@@ -1,0 +1,1501 @@
+ticket_id,subject,description,category,priority
+1,App crash,The application crashes when I upload files This is affecting our business.,Technical,High
+2,Usage clarification,I want to understand how this feature works Please help as soon as possible. This is affecting our business.,General Inquiry,Low
+3,Usage clarification,Where can I find the documentation Please help as soon as possible. This is affecting our business.,General Inquiry,Low
+4,Email verification issue,Login page throws an error,Account,Medium
+5,Performance issue,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+6,Documentation request,I want to understand how this feature works,General Inquiry,Medium
+7,How to use feature,I want to understand how this feature works This is affecting our business.,General Inquiry,Medium
+8,Invoice issue,I see an unexpected charge on my credit card Please help as soon as possible.,Billing,Urgent
+9,Performance issue,I keep getting a system error message Please help as soon as possible.,Technical,Urgent
+10,New integration request,Please add a dark mode to the application,Feature Request,Low
+11,Add dark mode,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+12,Charged twice,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+13,Add dark mode,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Medium
+14,Charged twice,I see an unexpected charge on my credit card Please help as soon as possible.,Billing,Urgent
+15,Invoice issue,The refund has not been processed yet Please help as soon as possible.,Billing,High
+16,UI enhancement,Add option to export reports,Feature Request,Low
+17,Billing discrepancy,The refund has not been processed yet,Billing,High
+18,Account locked,The password reset link is not working,Account,Medium
+19,Add dark mode,Add option to export reports,Feature Request,Low
+20,Password reset failed,Login page throws an error This is affecting our business.,Account,Medium
+21,Add dark mode,Dashboard could be more user-friendly This is affecting our business.,Feature Request,Medium
+22,Charged twice,The refund has not been processed yet Please help as soon as possible.,Billing,Urgent
+23,Export feature request,Improve UI responsiveness Please help as soon as possible.,Feature Request,Low
+24,Password reset failed,Email verification link has expired Please help as soon as possible.,Account,High
+25,Pricing question,I want to understand how this feature works,General Inquiry,Low
+26,Server timeout,File uploads are failing repeatedly,Technical,Urgent
+27,File upload failed,I keep getting a system error message Please help as soon as possible.,Technical,Urgent
+28,Export feature request,Improve UI responsiveness Please help as soon as possible.,Feature Request,Medium
+29,Server timeout,I keep getting a system error message,Technical,Urgent
+30,UI enhancement,Add option to export reports This is affecting our business.,Feature Request,Low
+31,Email verification issue,I cannot log into my account even after resetting my password,Account,Medium
+32,How to use feature,Where can I find the documentation,General Inquiry,Low
+33,New integration request,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+34,Pricing question,Need clarification on usage limits,General Inquiry,Low
+35,Performance issue,I keep getting a system error message,Technical,High
+36,Account locked,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,Medium
+37,Billing discrepancy,The refund has not been processed yet,Billing,High
+38,Login error,Email verification link has expired,Account,Medium
+39,Pricing question,Can you explain the pricing plans,General Inquiry,Low
+40,System error,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+41,Invoice issue,The refund has not been processed yet This is affecting our business.,Billing,High
+42,Charged twice,I was charged twice for my subscription this month,Billing,High
+43,How to use feature,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Low
+44,Invoice issue,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,High
+45,Billing discrepancy,There is an incorrect amount on my invoice,Billing,High
+46,Pricing question,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+47,Add dark mode,We need integration with another platform,Feature Request,Low
+48,Invoice issue,Billing amount does not match the plan,Billing,High
+49,Improve dashboard,Please add a dark mode to the application,Feature Request,Low
+50,Login error,The password reset link is not working Please help as soon as possible. This is affecting our business.,Account,Medium
+51,System error,The system is very slow today,Technical,High
+52,Email verification issue,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,Medium
+53,Pricing question,What is included in this subscription,General Inquiry,Low
+54,New integration request,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Low
+55,Improve dashboard,Add option to export reports,Feature Request,Medium
+56,Server timeout,I keep getting a system error message This is affecting our business.,Technical,High
+57,File upload failed,The application crashes when I upload files,Technical,Urgent
+58,System error,I keep getting a system error message Please help as soon as possible.,Technical,High
+59,Account locked,I cannot log into my account even after resetting my password,Account,High
+60,Charged twice,Billing amount does not match the plan This is affecting our business.,Billing,High
+61,Password reset failed,Login page throws an error Please help as soon as possible.,Account,High
+62,Plan details,Where can I find the documentation Please help as soon as possible. This is affecting our business.,General Inquiry,Medium
+63,UI enhancement,Add option to export reports Please help as soon as possible.,Feature Request,Low
+64,Refund not received,I was charged twice for my subscription this month Please help as soon as possible.,Billing,High
+65,New integration request,Please add a dark mode to the application This is affecting our business.,Feature Request,Low
+66,Pricing question,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+67,UI enhancement,Dashboard could be more user-friendly,Feature Request,Medium
+68,Cannot login,The password reset link is not working,Account,High
+69,New integration request,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Medium
+70,Refund not received,I see an unexpected charge on my credit card,Billing,High
+71,Invoice issue,I was charged twice for my subscription this month Please help as soon as possible.,Billing,High
+72,Account locked,The password reset link is not working This is affecting our business.,Account,High
+73,How to use feature,I want to understand how this feature works This is affecting our business.,General Inquiry,Low
+74,Account locked,My account got locked after multiple attempts,Account,Medium
+75,Billing discrepancy,Billing amount does not match the plan,Billing,High
+76,Charged twice,I was charged twice for my subscription this month,Billing,Urgent
+77,Export feature request,Dashboard could be more user-friendly,Feature Request,Low
+78,Add dark mode,Improve UI responsiveness Please help as soon as possible.,Feature Request,Medium
+79,Refund not received,There is an incorrect amount on my invoice,Billing,High
+80,Charged twice,There is an incorrect amount on my invoice Please help as soon as possible. This is affecting our business.,Billing,High
+81,Billing discrepancy,Billing amount does not match the plan,Billing,Urgent
+82,App crash,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+83,Documentation request,I want to understand how this feature works,General Inquiry,Low
+84,Unexpected charge,The refund has not been processed yet This is affecting our business.,Billing,Urgent
+85,File upload failed,File uploads are failing repeatedly,Technical,Urgent
+86,System error,Server times out during operations,Technical,High
+87,Plan details,Can you explain the pricing plans This is affecting our business.,General Inquiry,Low
+88,Unexpected charge,I see an unexpected charge on my credit card This is affecting our business.,Billing,High
+89,Cannot login,The password reset link is not working Please help as soon as possible.,Account,Medium
+90,Cannot login,I cannot log into my account even after resetting my password,Account,Medium
+91,Usage clarification,Need clarification on usage limits,General Inquiry,Low
+92,Documentation request,Can you explain the pricing plans This is affecting our business.,General Inquiry,Medium
+93,System error,File uploads are failing repeatedly This is affecting our business.,Technical,High
+94,Server timeout,I keep getting a system error message This is affecting our business.,Technical,Urgent
+95,Server timeout,Server times out during operations,Technical,Urgent
+96,Refund not received,I was charged twice for my subscription this month Please help as soon as possible.,Billing,Urgent
+97,Account locked,The password reset link is not working,Account,Medium
+98,File upload failed,The application crashes when I upload files,Technical,High
+99,Unexpected charge,There is an incorrect amount on my invoice Please help as soon as possible. This is affecting our business.,Billing,High
+100,Export feature request,Add option to export reports,Feature Request,Medium
+101,Charged twice,Billing amount does not match the plan,Billing,High
+102,Plan details,Can you explain the pricing plans Please help as soon as possible.,General Inquiry,Low
+103,Account locked,The password reset link is not working,Account,Medium
+104,Charged twice,There is an incorrect amount on my invoice,Billing,Urgent
+105,Documentation request,Can you explain the pricing plans,General Inquiry,Low
+106,UI enhancement,Dashboard could be more user-friendly,Feature Request,Medium
+107,Password reset failed,I cannot log into my account even after resetting my password,Account,High
+108,Charged twice,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,Urgent
+109,Email verification issue,Login page throws an error Please help as soon as possible. This is affecting our business.,Account,High
+110,System error,Server times out during operations Please help as soon as possible. This is affecting our business.,Technical,High
+111,File upload failed,The system is very slow today Please help as soon as possible.,Technical,High
+112,Export feature request,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Medium
+113,Charged twice,I see an unexpected charge on my credit card,Billing,High
+114,System error,I keep getting a system error message,Technical,High
+115,Plan details,Can you explain the pricing plans,General Inquiry,Medium
+116,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Low
+117,Unexpected charge,The refund has not been processed yet This is affecting our business.,Billing,Urgent
+118,Account locked,My account got locked after multiple attempts This is affecting our business.,Account,High
+119,How to use feature,I want to understand how this feature works,General Inquiry,Medium
+120,Usage clarification,Where can I find the documentation Please help as soon as possible.,General Inquiry,Medium
+121,Plan details,Need clarification on usage limits This is affecting our business.,General Inquiry,Low
+122,Export feature request,Improve UI responsiveness,Feature Request,Low
+123,New integration request,Improve UI responsiveness,Feature Request,Medium
+124,Password reset failed,The password reset link is not working Please help as soon as possible. This is affecting our business.,Account,High
+125,App crash,Server times out during operations,Technical,Urgent
+126,Documentation request,What is included in this subscription Please help as soon as possible. This is affecting our business.,General Inquiry,Low
+127,How to use feature,Where can I find the documentation,General Inquiry,Medium
+128,Server timeout,Server times out during operations,Technical,Urgent
+129,Password reset failed,Login page throws an error,Account,Medium
+130,App crash,The application crashes when I upload files,Technical,Urgent
+131,Pricing question,Where can I find the documentation This is affecting our business.,General Inquiry,Medium
+132,UI enhancement,We need integration with another platform,Feature Request,Medium
+133,Add dark mode,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Low
+134,Email verification issue,I cannot log into my account even after resetting my password,Account,High
+135,System error,File uploads are failing repeatedly,Technical,Urgent
+136,Documentation request,Can you explain the pricing plans,General Inquiry,Medium
+137,Email verification issue,I cannot log into my account even after resetting my password This is affecting our business.,Account,High
+138,Invoice issue,I was charged twice for my subscription this month This is affecting our business.,Billing,High
+139,Refund not received,There is an incorrect amount on my invoice,Billing,Urgent
+140,Invoice issue,The refund has not been processed yet Please help as soon as possible.,Billing,High
+141,Add dark mode,Dashboard could be more user-friendly,Feature Request,Low
+142,How to use feature,Where can I find the documentation Please help as soon as possible.,General Inquiry,Low
+143,Charged twice,I see an unexpected charge on my credit card,Billing,High
+144,How to use feature,Can you explain the pricing plans,General Inquiry,Low
+145,Password reset failed,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,High
+146,Unexpected charge,I see an unexpected charge on my credit card,Billing,High
+147,Password reset failed,Email verification link has expired Please help as soon as possible. This is affecting our business.,Account,High
+148,Invoice issue,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,Urgent
+149,Improve dashboard,Add option to export reports This is affecting our business.,Feature Request,Low
+150,Invoice issue,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,Urgent
+151,Pricing question,Can you explain the pricing plans,General Inquiry,Low
+152,Password reset failed,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,High
+153,Add dark mode,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+154,Charged twice,The refund has not been processed yet,Billing,High
+155,System error,The application crashes when I upload files,Technical,High
+156,File upload failed,Server times out during operations This is affecting our business.,Technical,Urgent
+157,Password reset failed,Login page throws an error,Account,High
+158,Export feature request,We need integration with another platform Please help as soon as possible. This is affecting our business.,Feature Request,Low
+159,Password reset failed,Email verification link has expired This is affecting our business.,Account,Medium
+160,Server timeout,I keep getting a system error message,Technical,Urgent
+161,Plan details,Can you explain the pricing plans,General Inquiry,Medium
+162,Refund not received,I see an unexpected charge on my credit card This is affecting our business.,Billing,High
+163,System error,The system is very slow today Please help as soon as possible. This is affecting our business.,Technical,High
+164,System error,The system is very slow today,Technical,Urgent
+165,Improve dashboard,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+166,Account locked,Email verification link has expired,Account,Medium
+167,Improve dashboard,Please add a dark mode to the application Please help as soon as possible. This is affecting our business.,Feature Request,Low
+168,Usage clarification,I want to understand how this feature works This is affecting our business.,General Inquiry,Medium
+169,Invoice issue,Billing amount does not match the plan,Billing,Urgent
+170,File upload failed,The application crashes when I upload files,Technical,Urgent
+171,Email verification issue,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,High
+172,Documentation request,Need clarification on usage limits,General Inquiry,Low
+173,UI enhancement,Dashboard could be more user-friendly,Feature Request,Low
+174,New integration request,Improve UI responsiveness,Feature Request,Medium
+175,Password reset failed,Login page throws an error Please help as soon as possible.,Account,Medium
+176,Usage clarification,Need clarification on usage limits,General Inquiry,Medium
+177,Unexpected charge,I see an unexpected charge on my credit card This is affecting our business.,Billing,High
+178,Refund not received,The refund has not been processed yet,Billing,High
+179,Export feature request,Improve UI responsiveness,Feature Request,Low
+180,Documentation request,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+181,Server timeout,The system is very slow today Please help as soon as possible.,Technical,High
+182,Invoice issue,There is an incorrect amount on my invoice This is affecting our business.,Billing,High
+183,System error,Server times out during operations Please help as soon as possible.,Technical,High
+184,Performance issue,Server times out during operations,Technical,High
+185,Cannot login,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,Medium
+186,Account locked,Email verification link has expired Please help as soon as possible.,Account,High
+187,Cannot login,The password reset link is not working,Account,High
+188,Pricing question,Where can I find the documentation This is affecting our business.,General Inquiry,Medium
+189,System error,The system is very slow today Please help as soon as possible.,Technical,Urgent
+190,Improve dashboard,Improve UI responsiveness,Feature Request,Medium
+191,Server timeout,File uploads are failing repeatedly,Technical,High
+192,Plan details,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Low
+193,Invoice issue,Billing amount does not match the plan This is affecting our business.,Billing,Urgent
+194,Add dark mode,Dashboard could be more user-friendly,Feature Request,Medium
+195,Add dark mode,Dashboard could be more user-friendly,Feature Request,Low
+196,Improve dashboard,Please add a dark mode to the application This is affecting our business.,Feature Request,Low
+197,Billing discrepancy,The refund has not been processed yet Please help as soon as possible. This is affecting our business.,Billing,High
+198,Export feature request,Dashboard could be more user-friendly,Feature Request,Low
+199,Account locked,The password reset link is not working,Account,High
+200,Charged twice,I was charged twice for my subscription this month,Billing,High
+201,App crash,Server times out during operations,Technical,High
+202,Pricing question,I want to understand how this feature works,General Inquiry,Low
+203,Cannot login,Login page throws an error,Account,High
+204,Plan details,Can you explain the pricing plans,General Inquiry,Low
+205,UI enhancement,We need integration with another platform Please help as soon as possible.,Feature Request,Medium
+206,Invoice issue,There is an incorrect amount on my invoice,Billing,Urgent
+207,Plan details,What is included in this subscription,General Inquiry,Medium
+208,Documentation request,Need clarification on usage limits,General Inquiry,Medium
+209,Documentation request,Where can I find the documentation Please help as soon as possible.,General Inquiry,Medium
+210,New integration request,We need integration with another platform,Feature Request,Low
+211,Billing discrepancy,I see an unexpected charge on my credit card,Billing,Urgent
+212,New integration request,Add option to export reports,Feature Request,Medium
+213,Plan details,I want to understand how this feature works This is affecting our business.,General Inquiry,Medium
+214,Pricing question,Can you explain the pricing plans,General Inquiry,Medium
+215,Email verification issue,The password reset link is not working,Account,Medium
+216,System error,The application crashes when I upload files,Technical,High
+217,UI enhancement,Improve UI responsiveness,Feature Request,Medium
+218,Invoice issue,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+219,Pricing question,Can you explain the pricing plans This is affecting our business.,General Inquiry,Low
+220,Charged twice,The refund has not been processed yet,Billing,High
+221,New integration request,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Medium
+222,Add dark mode,Add option to export reports Please help as soon as possible.,Feature Request,Low
+223,Server timeout,The system is very slow today This is affecting our business.,Technical,Urgent
+224,System error,Server times out during operations,Technical,Urgent
+225,New integration request,Improve UI responsiveness This is affecting our business.,Feature Request,Medium
+226,Server timeout,The system is very slow today,Technical,Urgent
+227,New integration request,We need integration with another platform Please help as soon as possible. This is affecting our business.,Feature Request,Low
+228,Password reset failed,Email verification link has expired Please help as soon as possible.,Account,High
+229,File upload failed,The system is very slow today Please help as soon as possible. This is affecting our business.,Technical,High
+230,Plan details,Where can I find the documentation Please help as soon as possible.,General Inquiry,Low
+231,Account locked,Login page throws an error Please help as soon as possible.,Account,High
+232,Server timeout,Server times out during operations This is affecting our business.,Technical,Urgent
+233,Password reset failed,I cannot log into my account even after resetting my password,Account,Medium
+234,Add dark mode,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+235,New integration request,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+236,Refund not received,I was charged twice for my subscription this month Please help as soon as possible.,Billing,High
+237,File upload failed,The application crashes when I upload files Please help as soon as possible.,Technical,Urgent
+238,Improve dashboard,Dashboard could be more user-friendly Please help as soon as possible. This is affecting our business.,Feature Request,Low
+239,New integration request,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+240,How to use feature,What is included in this subscription,General Inquiry,Medium
+241,Usage clarification,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+242,Unexpected charge,I see an unexpected charge on my credit card,Billing,High
+243,Improve dashboard,Add option to export reports,Feature Request,Low
+244,Password reset failed,I cannot log into my account even after resetting my password,Account,High
+245,Password reset failed,Login page throws an error,Account,Medium
+246,Login error,Email verification link has expired,Account,High
+247,Refund not received,The refund has not been processed yet,Billing,High
+248,Pricing question,Can you explain the pricing plans,General Inquiry,Medium
+249,UI enhancement,We need integration with another platform Please help as soon as possible.,Feature Request,Low
+250,Add dark mode,Improve UI responsiveness Please help as soon as possible.,Feature Request,Low
+251,Login error,My account got locked after multiple attempts,Account,Medium
+252,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Medium
+253,How to use feature,What is included in this subscription,General Inquiry,Medium
+254,Export feature request,Add option to export reports Please help as soon as possible.,Feature Request,Low
+255,Server timeout,File uploads are failing repeatedly,Technical,High
+256,Export feature request,Improve UI responsiveness Please help as soon as possible.,Feature Request,Medium
+257,New integration request,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Low
+258,Unexpected charge,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+259,Plan details,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+260,Export feature request,Please add a dark mode to the application,Feature Request,Low
+261,App crash,The system is very slow today,Technical,Urgent
+262,How to use feature,Can you explain the pricing plans,General Inquiry,Low
+263,Add dark mode,Add option to export reports,Feature Request,Medium
+264,UI enhancement,We need integration with another platform,Feature Request,Medium
+265,Billing discrepancy,I see an unexpected charge on my credit card,Billing,High
+266,Server timeout,I keep getting a system error message Please help as soon as possible.,Technical,High
+267,Refund not received,There is an incorrect amount on my invoice,Billing,High
+268,Billing discrepancy,I was charged twice for my subscription this month,Billing,Urgent
+269,Email verification issue,Email verification link has expired,Account,High
+270,How to use feature,Need clarification on usage limits,General Inquiry,Low
+271,Unexpected charge,I was charged twice for my subscription this month,Billing,Urgent
+272,Charged twice,There is an incorrect amount on my invoice,Billing,Urgent
+273,Password reset failed,The password reset link is not working Please help as soon as possible.,Account,Medium
+274,Refund not received,Billing amount does not match the plan Please help as soon as possible.,Billing,Urgent
+275,Server timeout,The application crashes when I upload files,Technical,High
+276,App crash,The system is very slow today Please help as soon as possible.,Technical,High
+277,Unexpected charge,I see an unexpected charge on my credit card Please help as soon as possible. This is affecting our business.,Billing,Urgent
+278,Add dark mode,Improve UI responsiveness Please help as soon as possible.,Feature Request,Medium
+279,Performance issue,Server times out during operations This is affecting our business.,Technical,High
+280,Performance issue,The application crashes when I upload files,Technical,Urgent
+281,Login error,Email verification link has expired,Account,Medium
+282,File upload failed,File uploads are failing repeatedly,Technical,High
+283,Export feature request,We need integration with another platform,Feature Request,Low
+284,Email verification issue,I cannot log into my account even after resetting my password This is affecting our business.,Account,High
+285,System error,I keep getting a system error message Please help as soon as possible.,Technical,High
+286,Invoice issue,I was charged twice for my subscription this month,Billing,High
+287,Password reset failed,My account got locked after multiple attempts This is affecting our business.,Account,Medium
+288,New integration request,Please add a dark mode to the application,Feature Request,Low
+289,Login error,I cannot log into my account even after resetting my password,Account,Medium
+290,App crash,Server times out during operations,Technical,Urgent
+291,Email verification issue,My account got locked after multiple attempts,Account,High
+292,Charged twice,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+293,Account locked,The password reset link is not working,Account,High
+294,How to use feature,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Low
+295,New integration request,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Low
+296,System error,The application crashes when I upload files,Technical,High
+297,Refund not received,The refund has not been processed yet This is affecting our business.,Billing,High
+298,Account locked,I cannot log into my account even after resetting my password,Account,Medium
+299,System error,Server times out during operations,Technical,High
+300,Email verification issue,Email verification link has expired,Account,Medium
+301,Plan details,Where can I find the documentation,General Inquiry,Medium
+302,Export feature request,We need integration with another platform Please help as soon as possible. This is affecting our business.,Feature Request,Low
+303,File upload failed,I keep getting a system error message,Technical,High
+304,Cannot login,Login page throws an error,Account,Medium
+305,Invoice issue,Billing amount does not match the plan,Billing,Urgent
+306,Billing discrepancy,Billing amount does not match the plan This is affecting our business.,Billing,High
+307,Email verification issue,Email verification link has expired,Account,Medium
+308,App crash,The application crashes when I upload files,Technical,Urgent
+309,Export feature request,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Low
+310,Improve dashboard,Improve UI responsiveness,Feature Request,Low
+311,File upload failed,File uploads are failing repeatedly,Technical,High
+312,Billing discrepancy,There is an incorrect amount on my invoice Please help as soon as possible. This is affecting our business.,Billing,High
+313,Charged twice,Billing amount does not match the plan,Billing,High
+314,Plan details,Need clarification on usage limits,General Inquiry,Low
+315,Password reset failed,My account got locked after multiple attempts,Account,High
+316,Account locked,Login page throws an error,Account,High
+317,Billing discrepancy,There is an incorrect amount on my invoice Please help as soon as possible. This is affecting our business.,Billing,Urgent
+318,Email verification issue,I cannot log into my account even after resetting my password This is affecting our business.,Account,High
+319,New integration request,Improve UI responsiveness,Feature Request,Low
+320,New integration request,We need integration with another platform Please help as soon as possible.,Feature Request,Low
+321,App crash,Server times out during operations,Technical,High
+322,Invoice issue,I was charged twice for my subscription this month,Billing,Urgent
+323,Plan details,Need clarification on usage limits,General Inquiry,Medium
+324,Charged twice,The refund has not been processed yet,Billing,High
+325,Plan details,Can you explain the pricing plans Please help as soon as possible. This is affecting our business.,General Inquiry,Low
+326,Server timeout,The system is very slow today Please help as soon as possible.,Technical,High
+327,System error,File uploads are failing repeatedly,Technical,High
+328,Refund not received,I see an unexpected charge on my credit card This is affecting our business.,Billing,Urgent
+329,File upload failed,I keep getting a system error message,Technical,Urgent
+330,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Medium
+331,Documentation request,What is included in this subscription Please help as soon as possible.,General Inquiry,Medium
+332,File upload failed,File uploads are failing repeatedly,Technical,Urgent
+333,Usage clarification,What is included in this subscription Please help as soon as possible. This is affecting our business.,General Inquiry,Low
+334,Usage clarification,Can you explain the pricing plans,General Inquiry,Low
+335,Performance issue,The system is very slow today Please help as soon as possible.,Technical,Urgent
+336,Billing discrepancy,There is an incorrect amount on my invoice This is affecting our business.,Billing,High
+337,New integration request,Please add a dark mode to the application,Feature Request,Medium
+338,Documentation request,What is included in this subscription Please help as soon as possible.,General Inquiry,Low
+339,App crash,Server times out during operations,Technical,Urgent
+340,How to use feature,What is included in this subscription,General Inquiry,Low
+341,Improve dashboard,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+342,Usage clarification,Need clarification on usage limits,General Inquiry,Medium
+343,Email verification issue,My account got locked after multiple attempts,Account,High
+344,Billing discrepancy,I see an unexpected charge on my credit card,Billing,Urgent
+345,Invoice issue,Billing amount does not match the plan,Billing,Urgent
+346,Refund not received,Billing amount does not match the plan,Billing,Urgent
+347,Documentation request,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Low
+348,Password reset failed,Login page throws an error Please help as soon as possible.,Account,Medium
+349,Cannot login,The password reset link is not working Please help as soon as possible.,Account,High
+350,File upload failed,Server times out during operations Please help as soon as possible.,Technical,High
+351,Export feature request,Add option to export reports,Feature Request,Medium
+352,Unexpected charge,The refund has not been processed yet,Billing,Urgent
+353,Server timeout,File uploads are failing repeatedly Please help as soon as possible.,Technical,Urgent
+354,Unexpected charge,The refund has not been processed yet,Billing,Urgent
+355,Plan details,I want to understand how this feature works,General Inquiry,Medium
+356,Improve dashboard,Dashboard could be more user-friendly,Feature Request,Low
+357,Usage clarification,I want to understand how this feature works,General Inquiry,Medium
+358,Login error,Login page throws an error Please help as soon as possible. This is affecting our business.,Account,Medium
+359,File upload failed,Server times out during operations Please help as soon as possible.,Technical,High
+360,Account locked,Email verification link has expired,Account,High
+361,App crash,File uploads are failing repeatedly,Technical,Urgent
+362,Add dark mode,Please add a dark mode to the application,Feature Request,Low
+363,New integration request,We need integration with another platform Please help as soon as possible.,Feature Request,Low
+364,Documentation request,I want to understand how this feature works,General Inquiry,Low
+365,Charged twice,I was charged twice for my subscription this month,Billing,High
+366,Password reset failed,My account got locked after multiple attempts Please help as soon as possible.,Account,High
+367,Charged twice,There is an incorrect amount on my invoice,Billing,High
+368,Export feature request,Improve UI responsiveness,Feature Request,Low
+369,Login error,The password reset link is not working,Account,Medium
+370,Charged twice,The refund has not been processed yet,Billing,High
+371,Unexpected charge,I was charged twice for my subscription this month This is affecting our business.,Billing,Urgent
+372,Export feature request,Improve UI responsiveness Please help as soon as possible.,Feature Request,Low
+373,Login error,Login page throws an error,Account,Medium
+374,Email verification issue,I cannot log into my account even after resetting my password,Account,High
+375,UI enhancement,Add option to export reports,Feature Request,Low
+376,Billing discrepancy,There is an incorrect amount on my invoice Please help as soon as possible. This is affecting our business.,Billing,High
+377,Usage clarification,Can you explain the pricing plans,General Inquiry,Low
+378,Unexpected charge,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+379,Pricing question,Can you explain the pricing plans,General Inquiry,Medium
+380,Add dark mode,Improve UI responsiveness Please help as soon as possible.,Feature Request,Low
+381,Usage clarification,What is included in this subscription This is affecting our business.,General Inquiry,Low
+382,Improve dashboard,Improve UI responsiveness Please help as soon as possible.,Feature Request,Low
+383,Documentation request,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+384,UI enhancement,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+385,Server timeout,File uploads are failing repeatedly,Technical,Urgent
+386,Password reset failed,I cannot log into my account even after resetting my password,Account,High
+387,New integration request,Add option to export reports,Feature Request,Medium
+388,Refund not received,The refund has not been processed yet,Billing,High
+389,Refund not received,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+390,Server timeout,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+391,Pricing question,Where can I find the documentation,General Inquiry,Medium
+392,Server timeout,I keep getting a system error message,Technical,Urgent
+393,Add dark mode,Improve UI responsiveness,Feature Request,Low
+394,Server timeout,Server times out during operations This is affecting our business.,Technical,Urgent
+395,Performance issue,The system is very slow today,Technical,Urgent
+396,Add dark mode,Add option to export reports,Feature Request,Medium
+397,Refund not received,The refund has not been processed yet Please help as soon as possible. This is affecting our business.,Billing,High
+398,Login error,My account got locked after multiple attempts,Account,High
+399,Plan details,Where can I find the documentation,General Inquiry,Medium
+400,Login error,I cannot log into my account even after resetting my password Please help as soon as possible. This is affecting our business.,Account,Medium
+401,Email verification issue,I cannot log into my account even after resetting my password,Account,Medium
+402,New integration request,Add option to export reports Please help as soon as possible.,Feature Request,Low
+403,Refund not received,There is an incorrect amount on my invoice,Billing,Urgent
+404,Usage clarification,Can you explain the pricing plans Please help as soon as possible.,General Inquiry,Medium
+405,Email verification issue,I cannot log into my account even after resetting my password This is affecting our business.,Account,Medium
+406,App crash,Server times out during operations,Technical,Urgent
+407,File upload failed,I keep getting a system error message This is affecting our business.,Technical,High
+408,Billing discrepancy,I was charged twice for my subscription this month,Billing,Urgent
+409,Usage clarification,What is included in this subscription,General Inquiry,Medium
+410,Documentation request,What is included in this subscription,General Inquiry,Low
+411,Billing discrepancy,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,Urgent
+412,Usage clarification,What is included in this subscription,General Inquiry,Medium
+413,Server timeout,I keep getting a system error message Please help as soon as possible.,Technical,High
+414,Documentation request,Where can I find the documentation Please help as soon as possible.,General Inquiry,Medium
+415,Cannot login,I cannot log into my account even after resetting my password,Account,High
+416,Add dark mode,Improve UI responsiveness Please help as soon as possible.,Feature Request,Medium
+417,Password reset failed,The password reset link is not working Please help as soon as possible.,Account,High
+418,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Low
+419,Add dark mode,We need integration with another platform Please help as soon as possible. This is affecting our business.,Feature Request,Low
+420,Billing discrepancy,There is an incorrect amount on my invoice,Billing,Urgent
+421,Unexpected charge,I was charged twice for my subscription this month,Billing,High
+422,Login error,Email verification link has expired Please help as soon as possible.,Account,Medium
+423,System error,File uploads are failing repeatedly,Technical,Urgent
+424,Documentation request,Can you explain the pricing plans,General Inquiry,Low
+425,How to use feature,What is included in this subscription,General Inquiry,Low
+426,Account locked,Login page throws an error,Account,Medium
+427,Improve dashboard,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+428,Charged twice,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+429,App crash,Server times out during operations Please help as soon as possible. This is affecting our business.,Technical,Urgent
+430,Password reset failed,The password reset link is not working,Account,Medium
+431,Performance issue,The system is very slow today,Technical,Urgent
+432,Server timeout,The application crashes when I upload files,Technical,High
+433,Performance issue,I keep getting a system error message This is affecting our business.,Technical,Urgent
+434,Server timeout,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+435,Export feature request,We need integration with another platform Please help as soon as possible.,Feature Request,Medium
+436,App crash,Server times out during operations,Technical,Urgent
+437,Email verification issue,Email verification link has expired This is affecting our business.,Account,High
+438,Refund not received,I was charged twice for my subscription this month Please help as soon as possible. This is affecting our business.,Billing,Urgent
+439,System error,Server times out during operations This is affecting our business.,Technical,High
+440,New integration request,Add option to export reports,Feature Request,Low
+441,Invoice issue,The refund has not been processed yet,Billing,High
+442,App crash,The system is very slow today,Technical,Urgent
+443,Cannot login,My account got locked after multiple attempts,Account,High
+444,New integration request,Please add a dark mode to the application,Feature Request,Low
+445,Password reset failed,Email verification link has expired This is affecting our business.,Account,High
+446,Improve dashboard,Improve UI responsiveness Please help as soon as possible.,Feature Request,Low
+447,How to use feature,Can you explain the pricing plans,General Inquiry,Low
+448,Billing discrepancy,There is an incorrect amount on my invoice,Billing,Urgent
+449,New integration request,Please add a dark mode to the application,Feature Request,Medium
+450,System error,File uploads are failing repeatedly,Technical,High
+451,Billing discrepancy,I was charged twice for my subscription this month Please help as soon as possible.,Billing,Urgent
+452,Unexpected charge,I was charged twice for my subscription this month Please help as soon as possible.,Billing,Urgent
+453,Cannot login,My account got locked after multiple attempts,Account,High
+454,Account locked,I cannot log into my account even after resetting my password,Account,Medium
+455,Unexpected charge,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,High
+456,Server timeout,Server times out during operations Please help as soon as possible. This is affecting our business.,Technical,High
+457,Export feature request,We need integration with another platform,Feature Request,Low
+458,Charged twice,I see an unexpected charge on my credit card,Billing,Urgent
+459,Cannot login,Email verification link has expired,Account,Medium
+460,Export feature request,Add option to export reports Please help as soon as possible. This is affecting our business.,Feature Request,Medium
+461,Export feature request,We need integration with another platform,Feature Request,Low
+462,New integration request,Improve UI responsiveness,Feature Request,Medium
+463,Refund not received,I was charged twice for my subscription this month,Billing,Urgent
+464,File upload failed,The application crashes when I upload files This is affecting our business.,Technical,Urgent
+465,Invoice issue,I see an unexpected charge on my credit card Please help as soon as possible.,Billing,Urgent
+466,Performance issue,The application crashes when I upload files,Technical,Urgent
+467,Account locked,My account got locked after multiple attempts,Account,High
+468,How to use feature,I want to understand how this feature works,General Inquiry,Medium
+469,Improve dashboard,Add option to export reports Please help as soon as possible. This is affecting our business.,Feature Request,Medium
+470,Cannot login,Email verification link has expired,Account,High
+471,Add dark mode,We need integration with another platform Please help as soon as possible.,Feature Request,Low
+472,How to use feature,What is included in this subscription Please help as soon as possible.,General Inquiry,Low
+473,New integration request,Dashboard could be more user-friendly This is affecting our business.,Feature Request,Low
+474,Server timeout,File uploads are failing repeatedly,Technical,Urgent
+475,Add dark mode,Please add a dark mode to the application This is affecting our business.,Feature Request,Low
+476,Add dark mode,Dashboard could be more user-friendly,Feature Request,Medium
+477,Documentation request,I want to understand how this feature works,General Inquiry,Low
+478,Account locked,My account got locked after multiple attempts,Account,Medium
+479,Pricing question,Can you explain the pricing plans,General Inquiry,Medium
+480,Cannot login,My account got locked after multiple attempts Please help as soon as possible. This is affecting our business.,Account,High
+481,App crash,The system is very slow today,Technical,High
+482,System error,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+483,New integration request,Improve UI responsiveness,Feature Request,Medium
+484,System error,I keep getting a system error message Please help as soon as possible.,Technical,High
+485,File upload failed,The system is very slow today This is affecting our business.,Technical,Urgent
+486,Invoice issue,The refund has not been processed yet Please help as soon as possible.,Billing,High
+487,Password reset failed,Login page throws an error,Account,High
+488,New integration request,Add option to export reports,Feature Request,Medium
+489,Unexpected charge,There is an incorrect amount on my invoice,Billing,High
+490,UI enhancement,We need integration with another platform,Feature Request,Low
+491,Cannot login,Email verification link has expired,Account,High
+492,Invoice issue,There is an incorrect amount on my invoice,Billing,High
+493,Server timeout,The application crashes when I upload files,Technical,Urgent
+494,Invoice issue,I was charged twice for my subscription this month,Billing,High
+495,Plan details,What is included in this subscription,General Inquiry,Low
+496,Billing discrepancy,I was charged twice for my subscription this month Please help as soon as possible.,Billing,High
+497,Export feature request,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+498,Charged twice,The refund has not been processed yet,Billing,High
+499,Charged twice,There is an incorrect amount on my invoice,Billing,Urgent
+500,File upload failed,I keep getting a system error message,Technical,Urgent
+501,Account locked,I cannot log into my account even after resetting my password,Account,High
+502,Login error,The password reset link is not working,Account,Medium
+503,Export feature request,Dashboard could be more user-friendly Please help as soon as possible. This is affecting our business.,Feature Request,Low
+504,New integration request,Dashboard could be more user-friendly,Feature Request,Low
+505,Charged twice,I see an unexpected charge on my credit card,Billing,High
+506,Performance issue,The system is very slow today,Technical,Urgent
+507,Email verification issue,Login page throws an error,Account,Medium
+508,Cannot login,I cannot log into my account even after resetting my password,Account,High
+509,Plan details,Need clarification on usage limits,General Inquiry,Low
+510,Cannot login,Login page throws an error Please help as soon as possible.,Account,Medium
+511,Unexpected charge,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,High
+512,New integration request,Improve UI responsiveness Please help as soon as possible.,Feature Request,Low
+513,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Medium
+514,New integration request,Dashboard could be more user-friendly This is affecting our business.,Feature Request,Low
+515,How to use feature,Where can I find the documentation Please help as soon as possible. This is affecting our business.,General Inquiry,Low
+516,System error,The application crashes when I upload files Please help as soon as possible.,Technical,High
+517,Password reset failed,I cannot log into my account even after resetting my password,Account,Medium
+518,Password reset failed,The password reset link is not working,Account,Medium
+519,App crash,Server times out during operations Please help as soon as possible.,Technical,High
+520,Invoice issue,There is an incorrect amount on my invoice,Billing,High
+521,Performance issue,Server times out during operations Please help as soon as possible.,Technical,High
+522,Account locked,Email verification link has expired,Account,High
+523,Invoice issue,I was charged twice for my subscription this month,Billing,Urgent
+524,Email verification issue,The password reset link is not working This is affecting our business.,Account,Medium
+525,System error,File uploads are failing repeatedly,Technical,Urgent
+526,Cannot login,My account got locked after multiple attempts Please help as soon as possible.,Account,Medium
+527,Login error,My account got locked after multiple attempts Please help as soon as possible.,Account,High
+528,Account locked,The password reset link is not working Please help as soon as possible.,Account,Medium
+529,Improve dashboard,Add option to export reports Please help as soon as possible.,Feature Request,Low
+530,Invoice issue,I was charged twice for my subscription this month This is affecting our business.,Billing,High
+531,New integration request,We need integration with another platform,Feature Request,Medium
+532,Pricing question,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+533,Charged twice,I was charged twice for my subscription this month Please help as soon as possible.,Billing,High
+534,Plan details,I want to understand how this feature works Please help as soon as possible. This is affecting our business.,General Inquiry,Medium
+535,How to use feature,I want to understand how this feature works,General Inquiry,Medium
+536,Unexpected charge,I see an unexpected charge on my credit card,Billing,Urgent
+537,Usage clarification,What is included in this subscription Please help as soon as possible.,General Inquiry,Medium
+538,Usage clarification,Where can I find the documentation,General Inquiry,Medium
+539,Charged twice,I was charged twice for my subscription this month,Billing,Urgent
+540,Email verification issue,The password reset link is not working,Account,High
+541,How to use feature,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Low
+542,System error,The system is very slow today Please help as soon as possible. This is affecting our business.,Technical,High
+543,Email verification issue,Email verification link has expired,Account,Medium
+544,How to use feature,What is included in this subscription,General Inquiry,Medium
+545,File upload failed,The system is very slow today,Technical,High
+546,UI enhancement,Improve UI responsiveness,Feature Request,Medium
+547,Invoice issue,The refund has not been processed yet,Billing,High
+548,Server timeout,I keep getting a system error message Please help as soon as possible.,Technical,High
+549,Account locked,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,Medium
+550,Login error,I cannot log into my account even after resetting my password,Account,Medium
+551,Add dark mode,We need integration with another platform This is affecting our business.,Feature Request,Medium
+552,Export feature request,Improve UI responsiveness Please help as soon as possible.,Feature Request,Medium
+553,Improve dashboard,We need integration with another platform This is affecting our business.,Feature Request,Low
+554,Invoice issue,Billing amount does not match the plan This is affecting our business.,Billing,Urgent
+555,UI enhancement,Dashboard could be more user-friendly,Feature Request,Low
+556,Charged twice,There is an incorrect amount on my invoice,Billing,Urgent
+557,Unexpected charge,Billing amount does not match the plan,Billing,Urgent
+558,UI enhancement,Dashboard could be more user-friendly,Feature Request,Medium
+559,UI enhancement,We need integration with another platform,Feature Request,Medium
+560,Charged twice,The refund has not been processed yet,Billing,High
+561,App crash,File uploads are failing repeatedly,Technical,Urgent
+562,App crash,The system is very slow today,Technical,High
+563,Export feature request,Improve UI responsiveness,Feature Request,Low
+564,Pricing question,Can you explain the pricing plans This is affecting our business.,General Inquiry,Low
+565,How to use feature,Where can I find the documentation This is affecting our business.,General Inquiry,Low
+566,Export feature request,Add option to export reports This is affecting our business.,Feature Request,Medium
+567,Refund not received,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+568,Login error,Login page throws an error Please help as soon as possible.,Account,High
+569,Email verification issue,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,Medium
+570,Usage clarification,Need clarification on usage limits,General Inquiry,Low
+571,Usage clarification,Where can I find the documentation,General Inquiry,Medium
+572,Usage clarification,Can you explain the pricing plans,General Inquiry,Medium
+573,UI enhancement,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Low
+574,Add dark mode,We need integration with another platform Please help as soon as possible.,Feature Request,Medium
+575,Account locked,The password reset link is not working,Account,High
+576,New integration request,Dashboard could be more user-friendly,Feature Request,Low
+577,Add dark mode,Add option to export reports Please help as soon as possible.,Feature Request,Low
+578,Billing discrepancy,I was charged twice for my subscription this month This is affecting our business.,Billing,High
+579,Charged twice,I was charged twice for my subscription this month This is affecting our business.,Billing,Urgent
+580,UI enhancement,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+581,Email verification issue,Login page throws an error Please help as soon as possible.,Account,High
+582,Usage clarification,Need clarification on usage limits This is affecting our business.,General Inquiry,Low
+583,Usage clarification,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+584,Performance issue,Server times out during operations Please help as soon as possible.,Technical,Urgent
+585,Plan details,Where can I find the documentation,General Inquiry,Medium
+586,Performance issue,The application crashes when I upload files Please help as soon as possible.,Technical,High
+587,Improve dashboard,Add option to export reports,Feature Request,Low
+588,Cannot login,The password reset link is not working Please help as soon as possible.,Account,High
+589,Performance issue,The application crashes when I upload files,Technical,Urgent
+590,Documentation request,What is included in this subscription,General Inquiry,Low
+591,Export feature request,We need integration with another platform,Feature Request,Medium
+592,How to use feature,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+593,Documentation request,What is included in this subscription Please help as soon as possible.,General Inquiry,Medium
+594,Usage clarification,I want to understand how this feature works,General Inquiry,Low
+595,Login error,The password reset link is not working This is affecting our business.,Account,Medium
+596,Add dark mode,Dashboard could be more user-friendly Please help as soon as possible. This is affecting our business.,Feature Request,Medium
+597,Login error,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,High
+598,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Low
+599,Invoice issue,I see an unexpected charge on my credit card,Billing,Urgent
+600,Pricing question,Need clarification on usage limits,General Inquiry,Low
+601,Refund not received,The refund has not been processed yet,Billing,Urgent
+602,Account locked,The password reset link is not working,Account,High
+603,Plan details,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Low
+604,Cannot login,Email verification link has expired,Account,High
+605,UI enhancement,We need integration with another platform,Feature Request,Low
+606,How to use feature,Where can I find the documentation,General Inquiry,Medium
+607,System error,File uploads are failing repeatedly Please help as soon as possible. This is affecting our business.,Technical,Urgent
+608,UI enhancement,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+609,Charged twice,I was charged twice for my subscription this month This is affecting our business.,Billing,High
+610,Login error,Email verification link has expired,Account,High
+611,Performance issue,Server times out during operations,Technical,Urgent
+612,Export feature request,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Low
+613,Pricing question,Can you explain the pricing plans,General Inquiry,Medium
+614,Login error,The password reset link is not working,Account,Medium
+615,Performance issue,The system is very slow today,Technical,Urgent
+616,Invoice issue,I see an unexpected charge on my credit card,Billing,High
+617,UI enhancement,Please add a dark mode to the application Please help as soon as possible. This is affecting our business.,Feature Request,Medium
+618,How to use feature,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+619,Billing discrepancy,Billing amount does not match the plan,Billing,Urgent
+620,Pricing question,What is included in this subscription,General Inquiry,Medium
+621,Unexpected charge,I see an unexpected charge on my credit card,Billing,High
+622,Pricing question,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Low
+623,Invoice issue,The refund has not been processed yet This is affecting our business.,Billing,Urgent
+624,Usage clarification,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+625,Refund not received,There is an incorrect amount on my invoice This is affecting our business.,Billing,High
+626,Refund not received,Billing amount does not match the plan,Billing,Urgent
+627,System error,Server times out during operations,Technical,Urgent
+628,Invoice issue,I was charged twice for my subscription this month This is affecting our business.,Billing,Urgent
+629,Cannot login,My account got locked after multiple attempts,Account,Medium
+630,UI enhancement,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Medium
+631,Charged twice,Billing amount does not match the plan,Billing,Urgent
+632,Performance issue,The system is very slow today,Technical,Urgent
+633,Export feature request,We need integration with another platform Please help as soon as possible.,Feature Request,Low
+634,Unexpected charge,Billing amount does not match the plan,Billing,Urgent
+635,Refund not received,I was charged twice for my subscription this month Please help as soon as possible.,Billing,High
+636,Invoice issue,I see an unexpected charge on my credit card,Billing,Urgent
+637,File upload failed,I keep getting a system error message Please help as soon as possible.,Technical,Urgent
+638,Account locked,The password reset link is not working,Account,Medium
+639,Plan details,What is included in this subscription,General Inquiry,Low
+640,Billing discrepancy,I was charged twice for my subscription this month,Billing,High
+641,Invoice issue,The refund has not been processed yet,Billing,Urgent
+642,New integration request,Please add a dark mode to the application,Feature Request,Medium
+643,UI enhancement,Add option to export reports,Feature Request,Medium
+644,Password reset failed,I cannot log into my account even after resetting my password,Account,Medium
+645,Plan details,Where can I find the documentation,General Inquiry,Low
+646,File upload failed,The system is very slow today,Technical,High
+647,Cannot login,I cannot log into my account even after resetting my password,Account,Medium
+648,Usage clarification,Can you explain the pricing plans This is affecting our business.,General Inquiry,Medium
+649,New integration request,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Medium
+650,Add dark mode,Add option to export reports,Feature Request,Medium
+651,Server timeout,File uploads are failing repeatedly,Technical,High
+652,Add dark mode,We need integration with another platform Please help as soon as possible.,Feature Request,Low
+653,App crash,The application crashes when I upload files This is affecting our business.,Technical,Urgent
+654,Export feature request,Please add a dark mode to the application,Feature Request,Low
+655,New integration request,Improve UI responsiveness,Feature Request,Medium
+656,Account locked,The password reset link is not working Please help as soon as possible.,Account,Medium
+657,Billing discrepancy,There is an incorrect amount on my invoice,Billing,High
+658,Invoice issue,Billing amount does not match the plan,Billing,Urgent
+659,Pricing question,Can you explain the pricing plans,General Inquiry,Low
+660,Performance issue,I keep getting a system error message Please help as soon as possible.,Technical,High
+661,Login error,Login page throws an error,Account,High
+662,Improve dashboard,Add option to export reports,Feature Request,Low
+663,Documentation request,What is included in this subscription Please help as soon as possible. This is affecting our business.,General Inquiry,Medium
+664,Plan details,Can you explain the pricing plans This is affecting our business.,General Inquiry,Low
+665,System error,The system is very slow today,Technical,Urgent
+666,File upload failed,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+667,Usage clarification,I want to understand how this feature works Please help as soon as possible. This is affecting our business.,General Inquiry,Medium
+668,Performance issue,File uploads are failing repeatedly,Technical,Urgent
+669,Improve dashboard,Improve UI responsiveness Please help as soon as possible. This is affecting our business.,Feature Request,Medium
+670,Add dark mode,Please add a dark mode to the application,Feature Request,Low
+671,Server timeout,The application crashes when I upload files,Technical,High
+672,Usage clarification,Need clarification on usage limits,General Inquiry,Medium
+673,Pricing question,Need clarification on usage limits This is affecting our business.,General Inquiry,Low
+674,Usage clarification,Where can I find the documentation,General Inquiry,Medium
+675,Login error,My account got locked after multiple attempts,Account,Medium
+676,Pricing question,What is included in this subscription Please help as soon as possible.,General Inquiry,Medium
+677,Cannot login,The password reset link is not working This is affecting our business.,Account,Medium
+678,Server timeout,I keep getting a system error message,Technical,Urgent
+679,Login error,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,High
+680,Charged twice,I was charged twice for my subscription this month Please help as soon as possible.,Billing,Urgent
+681,Invoice issue,There is an incorrect amount on my invoice,Billing,Urgent
+682,File upload failed,Server times out during operations,Technical,Urgent
+683,App crash,I keep getting a system error message,Technical,Urgent
+684,Pricing question,Can you explain the pricing plans This is affecting our business.,General Inquiry,Low
+685,Usage clarification,I want to understand how this feature works,General Inquiry,Medium
+686,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Low
+687,UI enhancement,Dashboard could be more user-friendly,Feature Request,Medium
+688,Performance issue,The system is very slow today,Technical,High
+689,Pricing question,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Medium
+690,Add dark mode,Please add a dark mode to the application,Feature Request,Medium
+691,Login error,My account got locked after multiple attempts,Account,Medium
+692,UI enhancement,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Low
+693,How to use feature,Need clarification on usage limits,General Inquiry,Low
+694,UI enhancement,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+695,Usage clarification,Need clarification on usage limits,General Inquiry,Low
+696,Performance issue,Server times out during operations Please help as soon as possible.,Technical,Urgent
+697,Email verification issue,My account got locked after multiple attempts Please help as soon as possible.,Account,High
+698,Add dark mode,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Low
+699,App crash,Server times out during operations,Technical,Urgent
+700,Documentation request,I want to understand how this feature works This is affecting our business.,General Inquiry,Medium
+701,Invoice issue,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,Urgent
+702,Refund not received,I see an unexpected charge on my credit card,Billing,High
+703,Plan details,Where can I find the documentation,General Inquiry,Low
+704,Login error,Login page throws an error,Account,Medium
+705,Export feature request,Add option to export reports This is affecting our business.,Feature Request,Low
+706,Charged twice,Billing amount does not match the plan,Billing,High
+707,UI enhancement,Please add a dark mode to the application,Feature Request,Medium
+708,Unexpected charge,The refund has not been processed yet,Billing,Urgent
+709,How to use feature,Can you explain the pricing plans,General Inquiry,Low
+710,File upload failed,File uploads are failing repeatedly,Technical,High
+711,File upload failed,Server times out during operations Please help as soon as possible. This is affecting our business.,Technical,Urgent
+712,New integration request,Add option to export reports,Feature Request,Medium
+713,Password reset failed,Login page throws an error,Account,High
+714,Add dark mode,Please add a dark mode to the application,Feature Request,Medium
+715,File upload failed,The application crashes when I upload files,Technical,High
+716,UI enhancement,Dashboard could be more user-friendly,Feature Request,Low
+717,Unexpected charge,There is an incorrect amount on my invoice,Billing,High
+718,Billing discrepancy,There is an incorrect amount on my invoice This is affecting our business.,Billing,Urgent
+719,Refund not received,I see an unexpected charge on my credit card,Billing,Urgent
+720,Account locked,My account got locked after multiple attempts Please help as soon as possible.,Account,High
+721,Unexpected charge,The refund has not been processed yet Please help as soon as possible. This is affecting our business.,Billing,High
+722,App crash,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+723,Server timeout,I keep getting a system error message,Technical,High
+724,Add dark mode,Add option to export reports,Feature Request,Low
+725,Usage clarification,What is included in this subscription,General Inquiry,Medium
+726,How to use feature,I want to understand how this feature works,General Inquiry,Medium
+727,Usage clarification,What is included in this subscription This is affecting our business.,General Inquiry,Low
+728,Login error,Login page throws an error,Account,High
+729,UI enhancement,Dashboard could be more user-friendly,Feature Request,Low
+730,Email verification issue,Email verification link has expired Please help as soon as possible. This is affecting our business.,Account,Medium
+731,Email verification issue,The password reset link is not working,Account,High
+732,Usage clarification,Can you explain the pricing plans This is affecting our business.,General Inquiry,Low
+733,System error,Server times out during operations,Technical,Urgent
+734,System error,Server times out during operations,Technical,High
+735,Pricing question,Where can I find the documentation,General Inquiry,Medium
+736,UI enhancement,Add option to export reports,Feature Request,Low
+737,Password reset failed,The password reset link is not working,Account,Medium
+738,System error,Server times out during operations,Technical,Urgent
+739,Plan details,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Medium
+740,Export feature request,Improve UI responsiveness This is affecting our business.,Feature Request,Medium
+741,File upload failed,Server times out during operations,Technical,Urgent
+742,How to use feature,I want to understand how this feature works,General Inquiry,Medium
+743,Performance issue,I keep getting a system error message Please help as soon as possible.,Technical,High
+744,Password reset failed,The password reset link is not working,Account,High
+745,Login error,Login page throws an error,Account,Medium
+746,Password reset failed,My account got locked after multiple attempts,Account,High
+747,Email verification issue,The password reset link is not working This is affecting our business.,Account,High
+748,Account locked,Login page throws an error Please help as soon as possible.,Account,High
+749,Cannot login,The password reset link is not working,Account,Medium
+750,Performance issue,Server times out during operations,Technical,High
+751,Email verification issue,My account got locked after multiple attempts Please help as soon as possible.,Account,High
+752,Account locked,Email verification link has expired,Account,High
+753,File upload failed,The system is very slow today Please help as soon as possible.,Technical,High
+754,Improve dashboard,We need integration with another platform Please help as soon as possible.,Feature Request,Low
+755,Export feature request,Dashboard could be more user-friendly This is affecting our business.,Feature Request,Low
+756,Billing discrepancy,I was charged twice for my subscription this month,Billing,High
+757,Add dark mode,Improve UI responsiveness,Feature Request,Medium
+758,Improve dashboard,Dashboard could be more user-friendly,Feature Request,Low
+759,Plan details,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Low
+760,Export feature request,Dashboard could be more user-friendly,Feature Request,Low
+761,Billing discrepancy,The refund has not been processed yet,Billing,High
+762,Add dark mode,Dashboard could be more user-friendly,Feature Request,Medium
+763,Add dark mode,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+764,Usage clarification,Can you explain the pricing plans,General Inquiry,Medium
+765,Add dark mode,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Low
+766,Server timeout,File uploads are failing repeatedly This is affecting our business.,Technical,High
+767,File upload failed,The application crashes when I upload files This is affecting our business.,Technical,Urgent
+768,How to use feature,Can you explain the pricing plans,General Inquiry,Low
+769,Password reset failed,Login page throws an error Please help as soon as possible.,Account,Medium
+770,Login error,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,Medium
+771,New integration request,Please add a dark mode to the application Please help as soon as possible. This is affecting our business.,Feature Request,Low
+772,Refund not received,I was charged twice for my subscription this month This is affecting our business.,Billing,High
+773,Usage clarification,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Medium
+774,Refund not received,The refund has not been processed yet,Billing,Urgent
+775,Billing discrepancy,There is an incorrect amount on my invoice,Billing,Urgent
+776,Documentation request,What is included in this subscription,General Inquiry,Medium
+777,Server timeout,Server times out during operations Please help as soon as possible. This is affecting our business.,Technical,Urgent
+778,Server timeout,I keep getting a system error message Please help as soon as possible. This is affecting our business.,Technical,High
+779,Documentation request,Can you explain the pricing plans,General Inquiry,Low
+780,App crash,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+781,Account locked,The password reset link is not working Please help as soon as possible.,Account,Medium
+782,Password reset failed,I cannot log into my account even after resetting my password,Account,Medium
+783,App crash,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+784,New integration request,Add option to export reports,Feature Request,Medium
+785,Account locked,Login page throws an error,Account,High
+786,Password reset failed,My account got locked after multiple attempts,Account,Medium
+787,Pricing question,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+788,Add dark mode,Please add a dark mode to the application,Feature Request,Low
+789,New integration request,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Medium
+790,Password reset failed,Email verification link has expired Please help as soon as possible.,Account,Medium
+791,Export feature request,Please add a dark mode to the application Please help as soon as possible. This is affecting our business.,Feature Request,Low
+792,System error,The system is very slow today,Technical,Urgent
+793,Unexpected charge,There is an incorrect amount on my invoice Please help as soon as possible. This is affecting our business.,Billing,Urgent
+794,Cannot login,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,Medium
+795,Charged twice,There is an incorrect amount on my invoice,Billing,High
+796,Unexpected charge,There is an incorrect amount on my invoice,Billing,High
+797,Export feature request,Dashboard could be more user-friendly,Feature Request,Medium
+798,Server timeout,The application crashes when I upload files,Technical,High
+799,Documentation request,Can you explain the pricing plans Please help as soon as possible.,General Inquiry,Medium
+800,Login error,Email verification link has expired Please help as soon as possible.,Account,Medium
+801,Server timeout,I keep getting a system error message,Technical,Urgent
+802,Server timeout,File uploads are failing repeatedly Please help as soon as possible.,Technical,Urgent
+803,How to use feature,Where can I find the documentation Please help as soon as possible.,General Inquiry,Low
+804,Improve dashboard,Improve UI responsiveness,Feature Request,Low
+805,Documentation request,What is included in this subscription,General Inquiry,Low
+806,Improve dashboard,Improve UI responsiveness Please help as soon as possible. This is affecting our business.,Feature Request,Medium
+807,Unexpected charge,The refund has not been processed yet Please help as soon as possible. This is affecting our business.,Billing,Urgent
+808,Server timeout,I keep getting a system error message,Technical,High
+809,Unexpected charge,The refund has not been processed yet Please help as soon as possible. This is affecting our business.,Billing,High
+810,Unexpected charge,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+811,Cannot login,My account got locked after multiple attempts This is affecting our business.,Account,Medium
+812,Login error,I cannot log into my account even after resetting my password,Account,Medium
+813,Charged twice,I see an unexpected charge on my credit card Please help as soon as possible.,Billing,Urgent
+814,File upload failed,Server times out during operations This is affecting our business.,Technical,Urgent
+815,Password reset failed,I cannot log into my account even after resetting my password,Account,High
+816,Invoice issue,I see an unexpected charge on my credit card,Billing,Urgent
+817,Email verification issue,Email verification link has expired Please help as soon as possible. This is affecting our business.,Account,Medium
+818,Add dark mode,Add option to export reports Please help as soon as possible. This is affecting our business.,Feature Request,Low
+819,Email verification issue,My account got locked after multiple attempts,Account,Medium
+820,Improve dashboard,We need integration with another platform,Feature Request,Low
+821,How to use feature,Need clarification on usage limits,General Inquiry,Medium
+822,Usage clarification,Where can I find the documentation Please help as soon as possible.,General Inquiry,Low
+823,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Low
+824,Improve dashboard,Please add a dark mode to the application,Feature Request,Medium
+825,Account locked,Email verification link has expired This is affecting our business.,Account,High
+826,App crash,Server times out during operations,Technical,High
+827,Add dark mode,We need integration with another platform Please help as soon as possible.,Feature Request,Medium
+828,Pricing question,What is included in this subscription,General Inquiry,Medium
+829,Export feature request,Dashboard could be more user-friendly,Feature Request,Low
+830,Password reset failed,Email verification link has expired,Account,Medium
+831,Server timeout,I keep getting a system error message This is affecting our business.,Technical,High
+832,UI enhancement,Improve UI responsiveness Please help as soon as possible.,Feature Request,Medium
+833,System error,Server times out during operations,Technical,Urgent
+834,Invoice issue,I see an unexpected charge on my credit card Please help as soon as possible.,Billing,Urgent
+835,Cannot login,Login page throws an error,Account,Medium
+836,Improve dashboard,Dashboard could be more user-friendly,Feature Request,Low
+837,How to use feature,Need clarification on usage limits,General Inquiry,Low
+838,System error,File uploads are failing repeatedly,Technical,High
+839,New integration request,Add option to export reports,Feature Request,Low
+840,Improve dashboard,Improve UI responsiveness Please help as soon as possible.,Feature Request,Low
+841,Email verification issue,My account got locked after multiple attempts,Account,High
+842,Password reset failed,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,High
+843,Billing discrepancy,I see an unexpected charge on my credit card Please help as soon as possible.,Billing,High
+844,Password reset failed,The password reset link is not working,Account,Medium
+845,Refund not received,I was charged twice for my subscription this month This is affecting our business.,Billing,Urgent
+846,Export feature request,Please add a dark mode to the application,Feature Request,Medium
+847,Export feature request,Improve UI responsiveness,Feature Request,Medium
+848,Usage clarification,Can you explain the pricing plans,General Inquiry,Medium
+849,Plan details,What is included in this subscription,General Inquiry,Low
+850,Pricing question,Can you explain the pricing plans This is affecting our business.,General Inquiry,Low
+851,Server timeout,Server times out during operations Please help as soon as possible.,Technical,Urgent
+852,Export feature request,Please add a dark mode to the application,Feature Request,Low
+853,Billing discrepancy,The refund has not been processed yet This is affecting our business.,Billing,High
+854,Billing discrepancy,I was charged twice for my subscription this month Please help as soon as possible.,Billing,High
+855,File upload failed,I keep getting a system error message,Technical,High
+856,Usage clarification,What is included in this subscription,General Inquiry,Low
+857,Login error,Email verification link has expired,Account,Medium
+858,System error,I keep getting a system error message,Technical,Urgent
+859,Login error,The password reset link is not working,Account,Medium
+860,Refund not received,Billing amount does not match the plan,Billing,High
+861,Password reset failed,I cannot log into my account even after resetting my password,Account,High
+862,Password reset failed,The password reset link is not working Please help as soon as possible.,Account,High
+863,Account locked,The password reset link is not working This is affecting our business.,Account,High
+864,Cannot login,The password reset link is not working,Account,High
+865,UI enhancement,We need integration with another platform Please help as soon as possible. This is affecting our business.,Feature Request,Low
+866,Improve dashboard,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+867,Cannot login,Email verification link has expired,Account,Medium
+868,Refund not received,The refund has not been processed yet,Billing,High
+869,Add dark mode,Improve UI responsiveness,Feature Request,Low
+870,UI enhancement,Improve UI responsiveness,Feature Request,Low
+871,Billing discrepancy,I was charged twice for my subscription this month This is affecting our business.,Billing,High
+872,App crash,The application crashes when I upload files,Technical,Urgent
+873,UI enhancement,Please add a dark mode to the application,Feature Request,Low
+874,Billing discrepancy,The refund has not been processed yet Please help as soon as possible. This is affecting our business.,Billing,High
+875,Unexpected charge,I was charged twice for my subscription this month Please help as soon as possible.,Billing,Urgent
+876,Charged twice,I see an unexpected charge on my credit card Please help as soon as possible.,Billing,Urgent
+877,File upload failed,Server times out during operations,Technical,Urgent
+878,Export feature request,Dashboard could be more user-friendly,Feature Request,Medium
+879,New integration request,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+880,New integration request,We need integration with another platform Please help as soon as possible.,Feature Request,Low
+881,New integration request,Please add a dark mode to the application,Feature Request,Medium
+882,Account locked,Login page throws an error,Account,High
+883,Usage clarification,What is included in this subscription Please help as soon as possible.,General Inquiry,Low
+884,Email verification issue,Login page throws an error,Account,High
+885,System error,Server times out during operations Please help as soon as possible.,Technical,Urgent
+886,App crash,The application crashes when I upload files This is affecting our business.,Technical,High
+887,Refund not received,I was charged twice for my subscription this month,Billing,Urgent
+888,Plan details,Need clarification on usage limits,General Inquiry,Medium
+889,Pricing question,Where can I find the documentation Please help as soon as possible.,General Inquiry,Low
+890,Plan details,Need clarification on usage limits,General Inquiry,Medium
+891,Account locked,I cannot log into my account even after resetting my password,Account,Medium
+892,Server timeout,I keep getting a system error message This is affecting our business.,Technical,High
+893,Improve dashboard,Add option to export reports,Feature Request,Medium
+894,Export feature request,Add option to export reports,Feature Request,Medium
+895,Charged twice,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,Urgent
+896,File upload failed,File uploads are failing repeatedly,Technical,Urgent
+897,Refund not received,I was charged twice for my subscription this month,Billing,Urgent
+898,File upload failed,The system is very slow today Please help as soon as possible.,Technical,High
+899,Email verification issue,Login page throws an error Please help as soon as possible.,Account,High
+900,Account locked,Email verification link has expired,Account,Medium
+901,Unexpected charge,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+902,File upload failed,File uploads are failing repeatedly Please help as soon as possible. This is affecting our business.,Technical,High
+903,Documentation request,Can you explain the pricing plans,General Inquiry,Medium
+904,App crash,The application crashes when I upload files,Technical,Urgent
+905,Server timeout,The system is very slow today,Technical,High
+906,Invoice issue,There is an incorrect amount on my invoice,Billing,Urgent
+907,Refund not received,I was charged twice for my subscription this month,Billing,Urgent
+908,Pricing question,Can you explain the pricing plans,General Inquiry,Low
+909,Email verification issue,Email verification link has expired Please help as soon as possible. This is affecting our business.,Account,Medium
+910,Unexpected charge,I see an unexpected charge on my credit card,Billing,Urgent
+911,Plan details,Need clarification on usage limits,General Inquiry,Low
+912,Cannot login,I cannot log into my account even after resetting my password This is affecting our business.,Account,Medium
+913,Password reset failed,Email verification link has expired Please help as soon as possible.,Account,High
+914,Charged twice,I was charged twice for my subscription this month Please help as soon as possible.,Billing,Urgent
+915,Charged twice,The refund has not been processed yet,Billing,High
+916,App crash,The application crashes when I upload files,Technical,High
+917,UI enhancement,Add option to export reports Please help as soon as possible. This is affecting our business.,Feature Request,Medium
+918,Account locked,Login page throws an error,Account,High
+919,System error,The application crashes when I upload files Please help as soon as possible.,Technical,High
+920,Refund not received,The refund has not been processed yet,Billing,High
+921,Documentation request,What is included in this subscription,General Inquiry,Low
+922,Pricing question,Where can I find the documentation,General Inquiry,Medium
+923,Refund not received,I was charged twice for my subscription this month,Billing,Urgent
+924,Performance issue,The application crashes when I upload files,Technical,Urgent
+925,Password reset failed,My account got locked after multiple attempts,Account,Medium
+926,File upload failed,The system is very slow today This is affecting our business.,Technical,Urgent
+927,Improve dashboard,We need integration with another platform,Feature Request,Low
+928,How to use feature,I want to understand how this feature works,General Inquiry,Medium
+929,Charged twice,The refund has not been processed yet This is affecting our business.,Billing,Urgent
+930,Billing discrepancy,Billing amount does not match the plan,Billing,High
+931,New integration request,Improve UI responsiveness Please help as soon as possible.,Feature Request,Medium
+932,Billing discrepancy,I was charged twice for my subscription this month,Billing,High
+933,Improve dashboard,Dashboard could be more user-friendly,Feature Request,Low
+934,Pricing question,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Medium
+935,Invoice issue,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,High
+936,Improve dashboard,Improve UI responsiveness Please help as soon as possible. This is affecting our business.,Feature Request,Low
+937,Add dark mode,Dashboard could be more user-friendly This is affecting our business.,Feature Request,Low
+938,New integration request,We need integration with another platform,Feature Request,Low
+939,Server timeout,The application crashes when I upload files,Technical,Urgent
+940,Password reset failed,My account got locked after multiple attempts,Account,High
+941,Email verification issue,The password reset link is not working,Account,High
+942,File upload failed,The system is very slow today Please help as soon as possible.,Technical,High
+943,Billing discrepancy,I see an unexpected charge on my credit card,Billing,High
+944,How to use feature,Where can I find the documentation,General Inquiry,Low
+945,Invoice issue,I was charged twice for my subscription this month,Billing,High
+946,UI enhancement,Add option to export reports Please help as soon as possible.,Feature Request,Low
+947,Account locked,I cannot log into my account even after resetting my password This is affecting our business.,Account,Medium
+948,Billing discrepancy,I see an unexpected charge on my credit card Please help as soon as possible.,Billing,High
+949,System error,Server times out during operations Please help as soon as possible.,Technical,High
+950,Billing discrepancy,The refund has not been processed yet Please help as soon as possible.,Billing,Urgent
+951,Refund not received,I see an unexpected charge on my credit card,Billing,Urgent
+952,Refund not received,There is an incorrect amount on my invoice,Billing,Urgent
+953,Invoice issue,I was charged twice for my subscription this month Please help as soon as possible.,Billing,Urgent
+954,Plan details,Where can I find the documentation Please help as soon as possible.,General Inquiry,Medium
+955,Charged twice,There is an incorrect amount on my invoice,Billing,Urgent
+956,Refund not received,I was charged twice for my subscription this month,Billing,High
+957,UI enhancement,Dashboard could be more user-friendly This is affecting our business.,Feature Request,Low
+958,File upload failed,The system is very slow today,Technical,High
+959,App crash,File uploads are failing repeatedly,Technical,High
+960,System error,Server times out during operations This is affecting our business.,Technical,Urgent
+961,File upload failed,File uploads are failing repeatedly,Technical,High
+962,Account locked,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,Medium
+963,Unexpected charge,The refund has not been processed yet Please help as soon as possible.,Billing,High
+964,Email verification issue,Login page throws an error Please help as soon as possible. This is affecting our business.,Account,High
+965,File upload failed,The system is very slow today Please help as soon as possible.,Technical,Urgent
+966,Charged twice,There is an incorrect amount on my invoice,Billing,Urgent
+967,System error,The application crashes when I upload files,Technical,Urgent
+968,Billing discrepancy,I see an unexpected charge on my credit card,Billing,High
+969,Documentation request,Where can I find the documentation,General Inquiry,Low
+970,Billing discrepancy,I see an unexpected charge on my credit card This is affecting our business.,Billing,Urgent
+971,Cannot login,Login page throws an error Please help as soon as possible.,Account,High
+972,How to use feature,Need clarification on usage limits,General Inquiry,Medium
+973,Charged twice,I was charged twice for my subscription this month,Billing,High
+974,How to use feature,I want to understand how this feature works,General Inquiry,Medium
+975,Documentation request,What is included in this subscription,General Inquiry,Low
+976,File upload failed,The application crashes when I upload files,Technical,Urgent
+977,Charged twice,I was charged twice for my subscription this month,Billing,High
+978,System error,The system is very slow today,Technical,High
+979,Add dark mode,Add option to export reports This is affecting our business.,Feature Request,Medium
+980,Performance issue,The application crashes when I upload files,Technical,High
+981,Export feature request,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Low
+982,Login error,I cannot log into my account even after resetting my password This is affecting our business.,Account,Medium
+983,Documentation request,Can you explain the pricing plans,General Inquiry,Medium
+984,Billing discrepancy,I was charged twice for my subscription this month,Billing,High
+985,App crash,The system is very slow today,Technical,Urgent
+986,UI enhancement,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Medium
+987,Performance issue,Server times out during operations This is affecting our business.,Technical,Urgent
+988,Export feature request,Please add a dark mode to the application,Feature Request,Low
+989,Unexpected charge,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,High
+990,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Low
+991,Charged twice,I see an unexpected charge on my credit card,Billing,High
+992,Login error,Email verification link has expired,Account,Medium
+993,Email verification issue,Email verification link has expired,Account,High
+994,File upload failed,The application crashes when I upload files,Technical,High
+995,System error,Server times out during operations,Technical,High
+996,Plan details,Need clarification on usage limits,General Inquiry,Low
+997,Invoice issue,I see an unexpected charge on my credit card,Billing,Urgent
+998,Plan details,What is included in this subscription,General Inquiry,Medium
+999,Refund not received,There is an incorrect amount on my invoice Please help as soon as possible. This is affecting our business.,Billing,High
+1000,Invoice issue,Billing amount does not match the plan Please help as soon as possible. This is affecting our business.,Billing,High
+1001,New integration request,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Medium
+1002,Add dark mode,Dashboard could be more user-friendly,Feature Request,Low
+1003,Pricing question,What is included in this subscription This is affecting our business.,General Inquiry,Low
+1004,Unexpected charge,The refund has not been processed yet Please help as soon as possible. This is affecting our business.,Billing,Urgent
+1005,System error,File uploads are failing repeatedly Please help as soon as possible.,Technical,Urgent
+1006,Password reset failed,Login page throws an error,Account,Medium
+1007,Cannot login,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,High
+1008,Server timeout,I keep getting a system error message,Technical,Urgent
+1009,Export feature request,We need integration with another platform,Feature Request,Low
+1010,Invoice issue,Billing amount does not match the plan This is affecting our business.,Billing,Urgent
+1011,App crash,Server times out during operations Please help as soon as possible.,Technical,Urgent
+1012,Password reset failed,My account got locked after multiple attempts Please help as soon as possible.,Account,High
+1013,Unexpected charge,I was charged twice for my subscription this month,Billing,Urgent
+1014,Refund not received,There is an incorrect amount on my invoice,Billing,High
+1015,Charged twice,The refund has not been processed yet This is affecting our business.,Billing,Urgent
+1016,Improve dashboard,Add option to export reports Please help as soon as possible. This is affecting our business.,Feature Request,Low
+1017,Add dark mode,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+1018,Login error,My account got locked after multiple attempts,Account,High
+1019,Plan details,Can you explain the pricing plans,General Inquiry,Low
+1020,Email verification issue,My account got locked after multiple attempts,Account,Medium
+1021,Email verification issue,Login page throws an error Please help as soon as possible. This is affecting our business.,Account,High
+1022,How to use feature,Where can I find the documentation,General Inquiry,Low
+1023,New integration request,Please add a dark mode to the application This is affecting our business.,Feature Request,Low
+1024,Improve dashboard,Improve UI responsiveness This is affecting our business.,Feature Request,Medium
+1025,Charged twice,I was charged twice for my subscription this month,Billing,Urgent
+1026,Pricing question,I want to understand how this feature works,General Inquiry,Medium
+1027,Invoice issue,Billing amount does not match the plan,Billing,High
+1028,Usage clarification,What is included in this subscription,General Inquiry,Low
+1029,Improve dashboard,Dashboard could be more user-friendly Please help as soon as possible. This is affecting our business.,Feature Request,Low
+1030,App crash,The application crashes when I upload files,Technical,Urgent
+1031,UI enhancement,Add option to export reports,Feature Request,Medium
+1032,Pricing question,Need clarification on usage limits This is affecting our business.,General Inquiry,Medium
+1033,Improve dashboard,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Low
+1034,Account locked,I cannot log into my account even after resetting my password Please help as soon as possible. This is affecting our business.,Account,Medium
+1035,How to use feature,Where can I find the documentation,General Inquiry,Low
+1036,Billing discrepancy,The refund has not been processed yet,Billing,Urgent
+1037,UI enhancement,Add option to export reports Please help as soon as possible.,Feature Request,Low
+1038,File upload failed,Server times out during operations Please help as soon as possible.,Technical,Urgent
+1039,Export feature request,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Low
+1040,Add dark mode,Add option to export reports This is affecting our business.,Feature Request,Low
+1041,App crash,I keep getting a system error message,Technical,Urgent
+1042,Usage clarification,Need clarification on usage limits,General Inquiry,Medium
+1043,How to use feature,What is included in this subscription,General Inquiry,Medium
+1044,Refund not received,I was charged twice for my subscription this month,Billing,Urgent
+1045,Billing discrepancy,I was charged twice for my subscription this month,Billing,High
+1046,Cannot login,I cannot log into my account even after resetting my password,Account,High
+1047,Export feature request,Add option to export reports,Feature Request,Medium
+1048,Pricing question,I want to understand how this feature works,General Inquiry,Medium
+1049,Usage clarification,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Low
+1050,Usage clarification,What is included in this subscription,General Inquiry,Low
+1051,Plan details,What is included in this subscription,General Inquiry,Low
+1052,Add dark mode,We need integration with another platform Please help as soon as possible.,Feature Request,Medium
+1053,Cannot login,My account got locked after multiple attempts Please help as soon as possible.,Account,High
+1054,Server timeout,The system is very slow today Please help as soon as possible.,Technical,High
+1055,Improve dashboard,Improve UI responsiveness Please help as soon as possible.,Feature Request,Medium
+1056,Refund not received,The refund has not been processed yet,Billing,Urgent
+1057,Performance issue,The application crashes when I upload files,Technical,Urgent
+1058,Performance issue,Server times out during operations Please help as soon as possible.,Technical,Urgent
+1059,Usage clarification,What is included in this subscription This is affecting our business.,General Inquiry,Low
+1060,Billing discrepancy,I was charged twice for my subscription this month Please help as soon as possible.,Billing,Urgent
+1061,Unexpected charge,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,High
+1062,File upload failed,Server times out during operations,Technical,High
+1063,Pricing question,Where can I find the documentation,General Inquiry,Medium
+1064,Billing discrepancy,I see an unexpected charge on my credit card Please help as soon as possible. This is affecting our business.,Billing,High
+1065,App crash,The application crashes when I upload files,Technical,High
+1066,Plan details,Can you explain the pricing plans Please help as soon as possible.,General Inquiry,Medium
+1067,Refund not received,Billing amount does not match the plan Please help as soon as possible. This is affecting our business.,Billing,High
+1068,Pricing question,Can you explain the pricing plans,General Inquiry,Low
+1069,Pricing question,Where can I find the documentation This is affecting our business.,General Inquiry,Medium
+1070,Cannot login,The password reset link is not working,Account,Medium
+1071,Email verification issue,Email verification link has expired,Account,High
+1072,Add dark mode,Add option to export reports,Feature Request,Low
+1073,Server timeout,The system is very slow today Please help as soon as possible.,Technical,Urgent
+1074,Usage clarification,What is included in this subscription This is affecting our business.,General Inquiry,Medium
+1075,Server timeout,The application crashes when I upload files Please help as soon as possible.,Technical,High
+1076,UI enhancement,We need integration with another platform,Feature Request,Medium
+1077,Password reset failed,The password reset link is not working,Account,Medium
+1078,Performance issue,I keep getting a system error message Please help as soon as possible.,Technical,High
+1079,File upload failed,Server times out during operations Please help as soon as possible. This is affecting our business.,Technical,Urgent
+1080,System error,The system is very slow today,Technical,Urgent
+1081,Performance issue,The application crashes when I upload files,Technical,High
+1082,Billing discrepancy,The refund has not been processed yet,Billing,Urgent
+1083,System error,File uploads are failing repeatedly Please help as soon as possible. This is affecting our business.,Technical,High
+1084,Pricing question,Can you explain the pricing plans,General Inquiry,Low
+1085,Invoice issue,The refund has not been processed yet,Billing,High
+1086,How to use feature,Where can I find the documentation,General Inquiry,Low
+1087,Plan details,I want to understand how this feature works,General Inquiry,Medium
+1088,Improve dashboard,Dashboard could be more user-friendly,Feature Request,Medium
+1089,Performance issue,I keep getting a system error message Please help as soon as possible.,Technical,Urgent
+1090,Performance issue,File uploads are failing repeatedly,Technical,Urgent
+1091,Server timeout,I keep getting a system error message,Technical,High
+1092,Cannot login,The password reset link is not working This is affecting our business.,Account,Medium
+1093,Add dark mode,We need integration with another platform Please help as soon as possible.,Feature Request,Low
+1094,Email verification issue,The password reset link is not working Please help as soon as possible.,Account,High
+1095,UI enhancement,Dashboard could be more user-friendly,Feature Request,Low
+1096,UI enhancement,Please add a dark mode to the application Please help as soon as possible. This is affecting our business.,Feature Request,Medium
+1097,Charged twice,Billing amount does not match the plan,Billing,High
+1098,Invoice issue,Billing amount does not match the plan Please help as soon as possible.,Billing,Urgent
+1099,Unexpected charge,The refund has not been processed yet,Billing,High
+1100,Export feature request,We need integration with another platform,Feature Request,Low
+1101,Email verification issue,The password reset link is not working Please help as soon as possible.,Account,Medium
+1102,Usage clarification,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Low
+1103,Unexpected charge,There is an incorrect amount on my invoice,Billing,Urgent
+1104,Server timeout,File uploads are failing repeatedly,Technical,High
+1105,App crash,The application crashes when I upload files Please help as soon as possible.,Technical,Urgent
+1106,App crash,The system is very slow today Please help as soon as possible.,Technical,High
+1107,Performance issue,File uploads are failing repeatedly Please help as soon as possible.,Technical,Urgent
+1108,Improve dashboard,We need integration with another platform,Feature Request,Medium
+1109,Password reset failed,Email verification link has expired,Account,Medium
+1110,Documentation request,I want to understand how this feature works Please help as soon as possible. This is affecting our business.,General Inquiry,Low
+1111,Billing discrepancy,Billing amount does not match the plan,Billing,Urgent
+1112,System error,Server times out during operations,Technical,Urgent
+1113,Add dark mode,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Low
+1114,Pricing question,Need clarification on usage limits,General Inquiry,Low
+1115,New integration request,Please add a dark mode to the application,Feature Request,Low
+1116,New integration request,Please add a dark mode to the application Please help as soon as possible. This is affecting our business.,Feature Request,Low
+1117,Plan details,What is included in this subscription,General Inquiry,Low
+1118,Plan details,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Medium
+1119,UI enhancement,Improve UI responsiveness,Feature Request,Low
+1120,Cannot login,The password reset link is not working,Account,Medium
+1121,Export feature request,Dashboard could be more user-friendly,Feature Request,Medium
+1122,UI enhancement,Dashboard could be more user-friendly,Feature Request,Low
+1123,Cannot login,The password reset link is not working,Account,High
+1124,Plan details,Need clarification on usage limits,General Inquiry,Medium
+1125,Plan details,Need clarification on usage limits This is affecting our business.,General Inquiry,Low
+1126,UI enhancement,Please add a dark mode to the application,Feature Request,Low
+1127,Unexpected charge,I was charged twice for my subscription this month,Billing,High
+1128,New integration request,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Medium
+1129,Usage clarification,Can you explain the pricing plans Please help as soon as possible.,General Inquiry,Medium
+1130,Add dark mode,Add option to export reports,Feature Request,Medium
+1131,Billing discrepancy,I see an unexpected charge on my credit card,Billing,High
+1132,Invoice issue,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,Urgent
+1133,Charged twice,I was charged twice for my subscription this month,Billing,High
+1134,App crash,File uploads are failing repeatedly,Technical,High
+1135,App crash,Server times out during operations,Technical,High
+1136,Server timeout,I keep getting a system error message,Technical,High
+1137,Improve dashboard,We need integration with another platform Please help as soon as possible. This is affecting our business.,Feature Request,Low
+1138,How to use feature,I want to understand how this feature works,General Inquiry,Low
+1139,App crash,The system is very slow today,Technical,Urgent
+1140,Refund not received,Billing amount does not match the plan,Billing,Urgent
+1141,Improve dashboard,Improve UI responsiveness,Feature Request,Low
+1142,File upload failed,File uploads are failing repeatedly,Technical,Urgent
+1143,App crash,File uploads are failing repeatedly,Technical,Urgent
+1144,Charged twice,I see an unexpected charge on my credit card Please help as soon as possible. This is affecting our business.,Billing,High
+1145,Billing discrepancy,The refund has not been processed yet Please help as soon as possible.,Billing,Urgent
+1146,UI enhancement,Please add a dark mode to the application,Feature Request,Low
+1147,Documentation request,Where can I find the documentation Please help as soon as possible.,General Inquiry,Low
+1148,Password reset failed,My account got locked after multiple attempts This is affecting our business.,Account,High
+1149,Invoice issue,Billing amount does not match the plan Please help as soon as possible.,Billing,Urgent
+1150,System error,The application crashes when I upload files Please help as soon as possible.,Technical,High
+1151,Add dark mode,Improve UI responsiveness Please help as soon as possible.,Feature Request,Medium
+1152,Refund not received,There is an incorrect amount on my invoice,Billing,Urgent
+1153,File upload failed,The system is very slow today Please help as soon as possible.,Technical,Urgent
+1154,App crash,The system is very slow today This is affecting our business.,Technical,Urgent
+1155,Cannot login,Login page throws an error,Account,High
+1156,Export feature request,We need integration with another platform,Feature Request,Low
+1157,System error,The system is very slow today,Technical,Urgent
+1158,Documentation request,What is included in this subscription,General Inquiry,Low
+1159,Usage clarification,What is included in this subscription,General Inquiry,Low
+1160,Charged twice,I was charged twice for my subscription this month This is affecting our business.,Billing,Urgent
+1161,Server timeout,File uploads are failing repeatedly,Technical,Urgent
+1162,Export feature request,Add option to export reports,Feature Request,Medium
+1163,Usage clarification,What is included in this subscription Please help as soon as possible. This is affecting our business.,General Inquiry,Low
+1164,Charged twice,I see an unexpected charge on my credit card,Billing,Urgent
+1165,Performance issue,The system is very slow today,Technical,Urgent
+1166,Performance issue,The application crashes when I upload files Please help as soon as possible.,Technical,High
+1167,System error,File uploads are failing repeatedly,Technical,High
+1168,Refund not received,The refund has not been processed yet,Billing,High
+1169,How to use feature,Where can I find the documentation,General Inquiry,Medium
+1170,Pricing question,I want to understand how this feature works This is affecting our business.,General Inquiry,Low
+1171,Refund not received,I see an unexpected charge on my credit card Please help as soon as possible.,Billing,High
+1172,Invoice issue,There is an incorrect amount on my invoice Please help as soon as possible.,Billing,High
+1173,Refund not received,The refund has not been processed yet,Billing,Urgent
+1174,Plan details,I want to understand how this feature works,General Inquiry,Low
+1175,Export feature request,Dashboard could be more user-friendly,Feature Request,Low
+1176,Account locked,Email verification link has expired,Account,High
+1177,Login error,My account got locked after multiple attempts,Account,High
+1178,Refund not received,The refund has not been processed yet,Billing,High
+1179,Login error,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,High
+1180,Email verification issue,The password reset link is not working Please help as soon as possible.,Account,Medium
+1181,App crash,I keep getting a system error message This is affecting our business.,Technical,High
+1182,Email verification issue,My account got locked after multiple attempts This is affecting our business.,Account,High
+1183,Improve dashboard,Dashboard could be more user-friendly,Feature Request,Medium
+1184,Billing discrepancy,I see an unexpected charge on my credit card,Billing,Urgent
+1185,Email verification issue,I cannot log into my account even after resetting my password,Account,Medium
+1186,Billing discrepancy,Billing amount does not match the plan Please help as soon as possible. This is affecting our business.,Billing,High
+1187,New integration request,We need integration with another platform,Feature Request,Medium
+1188,File upload failed,File uploads are failing repeatedly,Technical,High
+1189,System error,I keep getting a system error message This is affecting our business.,Technical,Urgent
+1190,Pricing question,Can you explain the pricing plans Please help as soon as possible.,General Inquiry,Low
+1191,How to use feature,Need clarification on usage limits,General Inquiry,Medium
+1192,Export feature request,We need integration with another platform,Feature Request,Medium
+1193,How to use feature,Where can I find the documentation Please help as soon as possible.,General Inquiry,Medium
+1194,How to use feature,Can you explain the pricing plans,General Inquiry,Medium
+1195,App crash,I keep getting a system error message,Technical,High
+1196,Invoice issue,I was charged twice for my subscription this month Please help as soon as possible.,Billing,High
+1197,Login error,Login page throws an error,Account,Medium
+1198,Invoice issue,The refund has not been processed yet Please help as soon as possible.,Billing,High
+1199,File upload failed,The system is very slow today This is affecting our business.,Technical,High
+1200,Refund not received,I was charged twice for my subscription this month,Billing,Urgent
+1201,Add dark mode,We need integration with another platform,Feature Request,Low
+1202,Account locked,Email verification link has expired This is affecting our business.,Account,Medium
+1203,File upload failed,The application crashes when I upload files,Technical,High
+1204,File upload failed,I keep getting a system error message,Technical,Urgent
+1205,Email verification issue,My account got locked after multiple attempts Please help as soon as possible.,Account,Medium
+1206,Plan details,Where can I find the documentation Please help as soon as possible.,General Inquiry,Medium
+1207,UI enhancement,Add option to export reports,Feature Request,Low
+1208,Billing discrepancy,Billing amount does not match the plan,Billing,High
+1209,Login error,Email verification link has expired Please help as soon as possible.,Account,High
+1210,Add dark mode,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+1211,Pricing question,Can you explain the pricing plans Please help as soon as possible.,General Inquiry,Medium
+1212,App crash,The application crashes when I upload files This is affecting our business.,Technical,Urgent
+1213,UI enhancement,Dashboard could be more user-friendly,Feature Request,Medium
+1214,Performance issue,File uploads are failing repeatedly,Technical,High
+1215,Pricing question,Where can I find the documentation,General Inquiry,Medium
+1216,Plan details,Need clarification on usage limits,General Inquiry,Low
+1217,UI enhancement,We need integration with another platform,Feature Request,Low
+1218,Export feature request,Add option to export reports,Feature Request,Low
+1219,File upload failed,File uploads are failing repeatedly,Technical,High
+1220,Plan details,Can you explain the pricing plans Please help as soon as possible.,General Inquiry,Low
+1221,System error,The application crashes when I upload files Please help as soon as possible.,Technical,High
+1222,Server timeout,I keep getting a system error message,Technical,High
+1223,Account locked,Login page throws an error,Account,Medium
+1224,Documentation request,What is included in this subscription This is affecting our business.,General Inquiry,Low
+1225,Password reset failed,Email verification link has expired,Account,Medium
+1226,Billing discrepancy,Billing amount does not match the plan,Billing,Urgent
+1227,System error,File uploads are failing repeatedly,Technical,Urgent
+1228,UI enhancement,Improve UI responsiveness This is affecting our business.,Feature Request,Low
+1229,UI enhancement,We need integration with another platform,Feature Request,Medium
+1230,Server timeout,Server times out during operations Please help as soon as possible.,Technical,Urgent
+1231,App crash,Server times out during operations Please help as soon as possible.,Technical,Urgent
+1232,Plan details,Can you explain the pricing plans This is affecting our business.,General Inquiry,Low
+1233,Export feature request,Dashboard could be more user-friendly,Feature Request,Low
+1234,File upload failed,The system is very slow today,Technical,High
+1235,System error,I keep getting a system error message Please help as soon as possible. This is affecting our business.,Technical,High
+1236,Cannot login,I cannot log into my account even after resetting my password,Account,High
+1237,Invoice issue,I was charged twice for my subscription this month,Billing,High
+1238,Improve dashboard,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Low
+1239,Cannot login,Email verification link has expired,Account,High
+1240,Charged twice,I was charged twice for my subscription this month,Billing,High
+1241,Cannot login,I cannot log into my account even after resetting my password,Account,Medium
+1242,File upload failed,File uploads are failing repeatedly,Technical,Urgent
+1243,App crash,The system is very slow today,Technical,High
+1244,Plan details,What is included in this subscription,General Inquiry,Low
+1245,Server timeout,I keep getting a system error message This is affecting our business.,Technical,Urgent
+1246,Improve dashboard,Improve UI responsiveness This is affecting our business.,Feature Request,Medium
+1247,Cannot login,My account got locked after multiple attempts,Account,High
+1248,Performance issue,File uploads are failing repeatedly Please help as soon as possible. This is affecting our business.,Technical,High
+1249,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Medium
+1250,Refund not received,I was charged twice for my subscription this month,Billing,Urgent
+1251,Billing discrepancy,I was charged twice for my subscription this month,Billing,Urgent
+1252,Add dark mode,We need integration with another platform,Feature Request,Low
+1253,Plan details,I want to understand how this feature works,General Inquiry,Medium
+1254,Export feature request,Please add a dark mode to the application This is affecting our business.,Feature Request,Medium
+1255,Charged twice,Billing amount does not match the plan,Billing,High
+1256,System error,File uploads are failing repeatedly,Technical,Urgent
+1257,Invoice issue,I see an unexpected charge on my credit card,Billing,Urgent
+1258,Performance issue,Server times out during operations Please help as soon as possible.,Technical,Urgent
+1259,Pricing question,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Low
+1260,System error,Server times out during operations Please help as soon as possible.,Technical,Urgent
+1261,How to use feature,What is included in this subscription,General Inquiry,Medium
+1262,Password reset failed,Email verification link has expired Please help as soon as possible.,Account,Medium
+1263,App crash,I keep getting a system error message,Technical,Urgent
+1264,Usage clarification,I want to understand how this feature works,General Inquiry,Medium
+1265,Refund not received,I see an unexpected charge on my credit card,Billing,Urgent
+1266,Server timeout,I keep getting a system error message,Technical,High
+1267,Charged twice,I see an unexpected charge on my credit card,Billing,High
+1268,Export feature request,Dashboard could be more user-friendly,Feature Request,Medium
+1269,Documentation request,I want to understand how this feature works,General Inquiry,Low
+1270,Login error,The password reset link is not working,Account,High
+1271,Charged twice,The refund has not been processed yet,Billing,Urgent
+1272,Export feature request,Dashboard could be more user-friendly,Feature Request,Medium
+1273,Login error,My account got locked after multiple attempts,Account,Medium
+1274,New integration request,Please add a dark mode to the application This is affecting our business.,Feature Request,Low
+1275,Login error,Email verification link has expired This is affecting our business.,Account,High
+1276,Usage clarification,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Medium
+1277,Password reset failed,I cannot log into my account even after resetting my password,Account,High
+1278,Performance issue,File uploads are failing repeatedly,Technical,High
+1279,Server timeout,The system is very slow today Please help as soon as possible.,Technical,Urgent
+1280,Performance issue,I keep getting a system error message,Technical,Urgent
+1281,Account locked,I cannot log into my account even after resetting my password Please help as soon as possible. This is affecting our business.,Account,High
+1282,Password reset failed,Email verification link has expired This is affecting our business.,Account,High
+1283,Invoice issue,The refund has not been processed yet This is affecting our business.,Billing,Urgent
+1284,Export feature request,Dashboard could be more user-friendly Please help as soon as possible.,Feature Request,Low
+1285,Refund not received,Billing amount does not match the plan,Billing,Urgent
+1286,System error,Server times out during operations Please help as soon as possible.,Technical,High
+1287,Password reset failed,I cannot log into my account even after resetting my password Please help as soon as possible.,Account,Medium
+1288,New integration request,Improve UI responsiveness,Feature Request,Medium
+1289,UI enhancement,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+1290,Unexpected charge,Billing amount does not match the plan This is affecting our business.,Billing,Urgent
+1291,Performance issue,Server times out during operations,Technical,Urgent
+1292,Login error,Email verification link has expired Please help as soon as possible.,Account,Medium
+1293,Improve dashboard,Add option to export reports This is affecting our business.,Feature Request,Low
+1294,Documentation request,I want to understand how this feature works This is affecting our business.,General Inquiry,Low
+1295,Improve dashboard,Please add a dark mode to the application,Feature Request,Medium
+1296,Billing discrepancy,I see an unexpected charge on my credit card This is affecting our business.,Billing,High
+1297,Cannot login,The password reset link is not working,Account,High
+1298,New integration request,Please add a dark mode to the application,Feature Request,Medium
+1299,Documentation request,Where can I find the documentation,General Inquiry,Medium
+1300,New integration request,Dashboard could be more user-friendly,Feature Request,Medium
+1301,Improve dashboard,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+1302,Login error,My account got locked after multiple attempts,Account,Medium
+1303,Unexpected charge,The refund has not been processed yet Please help as soon as possible.,Billing,High
+1304,Plan details,Where can I find the documentation Please help as soon as possible.,General Inquiry,Low
+1305,How to use feature,Need clarification on usage limits This is affecting our business.,General Inquiry,Medium
+1306,Unexpected charge,I was charged twice for my subscription this month Please help as soon as possible.,Billing,High
+1307,Unexpected charge,I see an unexpected charge on my credit card This is affecting our business.,Billing,Urgent
+1308,Invoice issue,There is an incorrect amount on my invoice Please help as soon as possible. This is affecting our business.,Billing,Urgent
+1309,Server timeout,File uploads are failing repeatedly,Technical,High
+1310,Password reset failed,The password reset link is not working,Account,Medium
+1311,File upload failed,Server times out during operations,Technical,Urgent
+1312,Refund not received,I was charged twice for my subscription this month,Billing,High
+1313,Plan details,Can you explain the pricing plans,General Inquiry,Medium
+1314,Documentation request,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Low
+1315,Login error,Email verification link has expired,Account,Medium
+1316,Password reset failed,The password reset link is not working Please help as soon as possible.,Account,High
+1317,How to use feature,What is included in this subscription,General Inquiry,Medium
+1318,Account locked,I cannot log into my account even after resetting my password,Account,High
+1319,Server timeout,The system is very slow today,Technical,Urgent
+1320,System error,The application crashes when I upload files This is affecting our business.,Technical,Urgent
+1321,Server timeout,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+1322,Export feature request,Add option to export reports Please help as soon as possible.,Feature Request,Medium
+1323,Account locked,My account got locked after multiple attempts,Account,Medium
+1324,File upload failed,I keep getting a system error message,Technical,High
+1325,New integration request,Please add a dark mode to the application,Feature Request,Medium
+1326,Account locked,I cannot log into my account even after resetting my password,Account,Medium
+1327,Pricing question,I want to understand how this feature works Please help as soon as possible. This is affecting our business.,General Inquiry,Medium
+1328,App crash,The application crashes when I upload files Please help as soon as possible.,Technical,Urgent
+1329,Add dark mode,Add option to export reports,Feature Request,Medium
+1330,Charged twice,The refund has not been processed yet,Billing,Urgent
+1331,Login error,The password reset link is not working,Account,High
+1332,Usage clarification,What is included in this subscription,General Inquiry,Medium
+1333,File upload failed,File uploads are failing repeatedly,Technical,High
+1334,Cannot login,I cannot log into my account even after resetting my password,Account,Medium
+1335,App crash,The system is very slow today,Technical,Urgent
+1336,Login error,The password reset link is not working,Account,High
+1337,Billing discrepancy,The refund has not been processed yet Please help as soon as possible.,Billing,High
+1338,Unexpected charge,The refund has not been processed yet Please help as soon as possible.,Billing,Urgent
+1339,Refund not received,I see an unexpected charge on my credit card,Billing,High
+1340,Export feature request,We need integration with another platform This is affecting our business.,Feature Request,Medium
+1341,App crash,The application crashes when I upload files This is affecting our business.,Technical,Urgent
+1342,Plan details,What is included in this subscription,General Inquiry,Low
+1343,Login error,I cannot log into my account even after resetting my password,Account,Medium
+1344,Pricing question,Can you explain the pricing plans,General Inquiry,Low
+1345,Plan details,Where can I find the documentation,General Inquiry,Medium
+1346,Pricing question,I want to understand how this feature works This is affecting our business.,General Inquiry,Medium
+1347,Plan details,Where can I find the documentation Please help as soon as possible.,General Inquiry,Low
+1348,Pricing question,What is included in this subscription Please help as soon as possible.,General Inquiry,Medium
+1349,System error,The application crashes when I upload files,Technical,High
+1350,Server timeout,Server times out during operations Please help as soon as possible.,Technical,High
+1351,Email verification issue,I cannot log into my account even after resetting my password,Account,High
+1352,Refund not received,I was charged twice for my subscription this month,Billing,Urgent
+1353,Refund not received,Billing amount does not match the plan,Billing,High
+1354,Invoice issue,I see an unexpected charge on my credit card,Billing,Urgent
+1355,Improve dashboard,Please add a dark mode to the application Please help as soon as possible. This is affecting our business.,Feature Request,Medium
+1356,App crash,The application crashes when I upload files,Technical,Urgent
+1357,Account locked,Email verification link has expired This is affecting our business.,Account,High
+1358,Login error,Login page throws an error,Account,Medium
+1359,App crash,Server times out during operations Please help as soon as possible.,Technical,High
+1360,How to use feature,Need clarification on usage limits,General Inquiry,Low
+1361,System error,I keep getting a system error message,Technical,High
+1362,Charged twice,There is an incorrect amount on my invoice,Billing,Urgent
+1363,Charged twice,There is an incorrect amount on my invoice This is affecting our business.,Billing,Urgent
+1364,Server timeout,File uploads are failing repeatedly,Technical,Urgent
+1365,App crash,I keep getting a system error message,Technical,High
+1366,Pricing question,Need clarification on usage limits,General Inquiry,Low
+1367,File upload failed,File uploads are failing repeatedly Please help as soon as possible.,Technical,Urgent
+1368,Export feature request,Improve UI responsiveness,Feature Request,Low
+1369,Pricing question,What is included in this subscription Please help as soon as possible. This is affecting our business.,General Inquiry,Medium
+1370,Refund not received,I see an unexpected charge on my credit card,Billing,High
+1371,Improve dashboard,We need integration with another platform,Feature Request,Low
+1372,Export feature request,We need integration with another platform,Feature Request,Medium
+1373,Email verification issue,Email verification link has expired,Account,Medium
+1374,Login error,Email verification link has expired Please help as soon as possible. This is affecting our business.,Account,Medium
+1375,File upload failed,The system is very slow today,Technical,High
+1376,System error,The application crashes when I upload files,Technical,Urgent
+1377,System error,Server times out during operations Please help as soon as possible.,Technical,High
+1378,Export feature request,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Low
+1379,Pricing question,Where can I find the documentation,General Inquiry,Medium
+1380,Plan details,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Low
+1381,Pricing question,Where can I find the documentation,General Inquiry,Low
+1382,Unexpected charge,There is an incorrect amount on my invoice,Billing,Urgent
+1383,Billing discrepancy,Billing amount does not match the plan Please help as soon as possible.,Billing,Urgent
+1384,UI enhancement,Improve UI responsiveness,Feature Request,Medium
+1385,File upload failed,File uploads are failing repeatedly Please help as soon as possible.,Technical,High
+1386,Add dark mode,Add option to export reports,Feature Request,Medium
+1387,Pricing question,What is included in this subscription,General Inquiry,Medium
+1388,Cannot login,The password reset link is not working,Account,Medium
+1389,Pricing question,Can you explain the pricing plans Please help as soon as possible.,General Inquiry,Low
+1390,Email verification issue,Login page throws an error,Account,Medium
+1391,Documentation request,Need clarification on usage limits,General Inquiry,Low
+1392,Export feature request,We need integration with another platform This is affecting our business.,Feature Request,Medium
+1393,Charged twice,I see an unexpected charge on my credit card,Billing,High
+1394,Performance issue,File uploads are failing repeatedly,Technical,High
+1395,Password reset failed,The password reset link is not working,Account,Medium
+1396,Improve dashboard,We need integration with another platform Please help as soon as possible.,Feature Request,Low
+1397,Plan details,Where can I find the documentation,General Inquiry,Medium
+1398,Cannot login,Email verification link has expired Please help as soon as possible. This is affecting our business.,Account,Medium
+1399,Login error,Login page throws an error,Account,Medium
+1400,Login error,Email verification link has expired,Account,Medium
+1401,Performance issue,Server times out during operations Please help as soon as possible.,Technical,High
+1402,Refund not received,I was charged twice for my subscription this month Please help as soon as possible.,Billing,Urgent
+1403,Server timeout,The system is very slow today Please help as soon as possible.,Technical,High
+1404,New integration request,Improve UI responsiveness,Feature Request,Low
+1405,Login error,The password reset link is not working,Account,Medium
+1406,New integration request,Improve UI responsiveness,Feature Request,Low
+1407,Invoice issue,Billing amount does not match the plan Please help as soon as possible.,Billing,Urgent
+1408,Account locked,Login page throws an error Please help as soon as possible.,Account,Medium
+1409,Pricing question,I want to understand how this feature works,General Inquiry,Low
+1410,File upload failed,Server times out during operations Please help as soon as possible. This is affecting our business.,Technical,High
+1411,Charged twice,I was charged twice for my subscription this month,Billing,High
+1412,Login error,My account got locked after multiple attempts Please help as soon as possible. This is affecting our business.,Account,Medium
+1413,Documentation request,Can you explain the pricing plans This is affecting our business.,General Inquiry,Low
+1414,Invoice issue,There is an incorrect amount on my invoice This is affecting our business.,Billing,High
+1415,Pricing question,Can you explain the pricing plans,General Inquiry,Low
+1416,Password reset failed,Login page throws an error Please help as soon as possible.,Account,Medium
+1417,Performance issue,Server times out during operations Please help as soon as possible.,Technical,Urgent
+1418,Unexpected charge,Billing amount does not match the plan,Billing,Urgent
+1419,Cannot login,I cannot log into my account even after resetting my password,Account,Medium
+1420,Plan details,Need clarification on usage limits This is affecting our business.,General Inquiry,Medium
+1421,Usage clarification,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Low
+1422,Refund not received,The refund has not been processed yet,Billing,High
+1423,Documentation request,Where can I find the documentation,General Inquiry,Medium
+1424,Password reset failed,Login page throws an error,Account,Medium
+1425,Server timeout,File uploads are failing repeatedly Please help as soon as possible. This is affecting our business.,Technical,High
+1426,UI enhancement,Improve UI responsiveness This is affecting our business.,Feature Request,Medium
+1427,New integration request,Please add a dark mode to the application Please help as soon as possible.,Feature Request,Medium
+1428,Cannot login,My account got locked after multiple attempts,Account,Medium
+1429,Server timeout,The system is very slow today,Technical,High
+1430,Charged twice,Billing amount does not match the plan Please help as soon as possible.,Billing,High
+1431,Plan details,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Medium
+1432,Account locked,My account got locked after multiple attempts Please help as soon as possible.,Account,Medium
+1433,Documentation request,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Medium
+1434,Cannot login,My account got locked after multiple attempts,Account,Medium
+1435,Export feature request,We need integration with another platform Please help as soon as possible. This is affecting our business.,Feature Request,Medium
+1436,Usage clarification,What is included in this subscription Please help as soon as possible.,General Inquiry,Medium
+1437,Password reset failed,I cannot log into my account even after resetting my password,Account,High
+1438,App crash,File uploads are failing repeatedly,Technical,Urgent
+1439,Add dark mode,Please add a dark mode to the application Please help as soon as possible. This is affecting our business.,Feature Request,Low
+1440,App crash,File uploads are failing repeatedly,Technical,Urgent
+1441,Cannot login,I cannot log into my account even after resetting my password,Account,Medium
+1442,Login error,The password reset link is not working Please help as soon as possible.,Account,Medium
+1443,Performance issue,Server times out during operations,Technical,High
+1444,Usage clarification,What is included in this subscription,General Inquiry,Medium
+1445,Invoice issue,The refund has not been processed yet,Billing,High
+1446,New integration request,Please add a dark mode to the application,Feature Request,Low
+1447,Refund not received,The refund has not been processed yet Please help as soon as possible.,Billing,High
+1448,Email verification issue,Email verification link has expired,Account,High
+1449,Charged twice,I see an unexpected charge on my credit card,Billing,High
+1450,Documentation request,Where can I find the documentation,General Inquiry,Low
+1451,Refund not received,There is an incorrect amount on my invoice,Billing,Urgent
+1452,App crash,File uploads are failing repeatedly,Technical,Urgent
+1453,Refund not received,I see an unexpected charge on my credit card This is affecting our business.,Billing,Urgent
+1454,Refund not received,The refund has not been processed yet,Billing,Urgent
+1455,How to use feature,Need clarification on usage limits,General Inquiry,Low
+1456,Billing discrepancy,I was charged twice for my subscription this month Please help as soon as possible.,Billing,High
+1457,Refund not received,The refund has not been processed yet,Billing,Urgent
+1458,Documentation request,Can you explain the pricing plans This is affecting our business.,General Inquiry,Medium
+1459,File upload failed,Server times out during operations This is affecting our business.,Technical,Urgent
+1460,Billing discrepancy,There is an incorrect amount on my invoice Please help as soon as possible. This is affecting our business.,Billing,High
+1461,Invoice issue,I see an unexpected charge on my credit card,Billing,High
+1462,New integration request,Improve UI responsiveness,Feature Request,Low
+1463,Export feature request,Please add a dark mode to the application,Feature Request,Medium
+1464,App crash,The application crashes when I upload files,Technical,Urgent
+1465,Pricing question,Where can I find the documentation,General Inquiry,Low
+1466,Performance issue,I keep getting a system error message,Technical,Urgent
+1467,UI enhancement,Add option to export reports,Feature Request,Low
+1468,Login error,I cannot log into my account even after resetting my password,Account,Medium
+1469,Server timeout,Server times out during operations Please help as soon as possible.,Technical,High
+1470,UI enhancement,Improve UI responsiveness,Feature Request,Medium
+1471,Password reset failed,Email verification link has expired,Account,High
+1472,Unexpected charge,The refund has not been processed yet,Billing,Urgent
+1473,Invoice issue,The refund has not been processed yet,Billing,High
+1474,Invoice issue,I see an unexpected charge on my credit card,Billing,Urgent
+1475,Usage clarification,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Low
+1476,Invoice issue,There is an incorrect amount on my invoice,Billing,High
+1477,Pricing question,I want to understand how this feature works Please help as soon as possible.,General Inquiry,Medium
+1478,System error,File uploads are failing repeatedly,Technical,Urgent
+1479,UI enhancement,We need integration with another platform This is affecting our business.,Feature Request,Medium
+1480,Server timeout,Server times out during operations,Technical,High
+1481,Password reset failed,Login page throws an error,Account,Medium
+1482,Add dark mode,Please add a dark mode to the application,Feature Request,Low
+1483,Server timeout,The system is very slow today,Technical,High
+1484,Export feature request,Add option to export reports Please help as soon as possible.,Feature Request,Low
+1485,System error,I keep getting a system error message,Technical,Urgent
+1486,Plan details,What is included in this subscription Please help as soon as possible.,General Inquiry,Low
+1487,Performance issue,File uploads are failing repeatedly,Technical,High
+1488,System error,The system is very slow today,Technical,High
+1489,System error,File uploads are failing repeatedly Please help as soon as possible. This is affecting our business.,Technical,High
+1490,Refund not received,Billing amount does not match the plan,Billing,High
+1491,Charged twice,Billing amount does not match the plan Please help as soon as possible.,Billing,Urgent
+1492,Usage clarification,Need clarification on usage limits Please help as soon as possible.,General Inquiry,Medium
+1493,Usage clarification,What is included in this subscription,General Inquiry,Low
+1494,Performance issue,Server times out during operations Please help as soon as possible.,Technical,High
+1495,Invoice issue,Billing amount does not match the plan This is affecting our business.,Billing,High
+1496,System error,I keep getting a system error message,Technical,High
+1497,Email verification issue,Login page throws an error Please help as soon as possible. This is affecting our business.,Account,High
+1498,Password reset failed,Email verification link has expired,Account,Medium
+1499,App crash,I keep getting a system error message This is affecting our business.,Technical,Urgent
+1500,Server timeout,Server times out during operations,Technical,Urgent
